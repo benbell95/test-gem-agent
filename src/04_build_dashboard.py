@@ -334,6 +334,11 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
   }}
   #tooltip .tt-title {{ font-weight: 650; margin-bottom: 2px; color: #FFFFFF; }}
   #tooltip .tt-muted {{ color: #C1CFD8; font-size: 11.5px; }}
+  #tooltip.tt-wide {{ max-width: 370px; padding: 11px 13px; line-height: 1.5; }}
+  #tooltip .tt-section {{ margin-top: 6px; font-size: 11.6px; color: #D7E1E7; }}
+  #tooltip .tt-section:first-of-type {{ margin-top: 5px; }}
+  #tooltip .tt-k {{ color: #8FD3D3; font-weight: 650; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.04em; margin-right: 4px; }}
+  #tooltip .tt-caveat {{ margin-top: 6px; padding-top: 6px; border-top: 1px solid rgba(255,255,255,0.14); font-size: 11.2px; color: #F5D59B; }}
 
   .pair-row {{ display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--border); font-size: 12.5px; }}
   .pair-row:last-child {{ border-bottom: none; }}
@@ -405,7 +410,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
       <div class="card">
         <div class="card-head">
           <div>
-            <h2 class="card-title">National Indicative Benchmark Exceedance Rates</h2>
+            <div class="title-row">
+              <h2 class="card-title">National Indicative Benchmark Exceedance Rates</h2>
+              <button type="button" class="method-pill" data-method="benchmarks"><span class="mp-icon" aria-hidden="true">ⓘ</span> Site-level · &lt;LOD bounds</button>
+            </div>
             <p class="card-desc">Percentage of monitored sites failing indicative screening thresholds (not statutory WFD status).</p>
           </div>
           <div class="seg-group" id="sens-toggle" role="group" aria-label="Censoring sensitivity">
@@ -421,7 +429,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
       <div class="card">
         <div class="card-head">
           <div>
-            <h2 class="card-title">Multi-Stressor Co-Exceedance per Site</h2>
+            <div class="title-row">
+              <h2 class="card-title">Multi-Stressor Co-Exceedance per Site</h2>
+              <button type="button" class="method-pill" data-method="stressors"><span class="mp-icon" aria-hidden="true">ⓘ</span> 5-Criterion Co-Exceedance</button>
+            </div>
             <p class="card-desc">Simultaneous failures across 5 core criteria (PO₄ alk-strat., NO₃ &gt;5 mg/L, NH₄ P90, DO P10 &lt;60%, pH 6–9).</p>
           </div>
         </div>
@@ -449,7 +460,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
     <div class="card">
       <div class="card-head">
         <div>
-          <h2 class="card-title">Network Survey Coverage Across Monitoring Disciplines (2021–2024)</h2>
+          <div class="title-row">
+            <h2 class="card-title">Network Survey Coverage Across Monitoring Disciplines (2021–2024)</h2>
+            <button type="button" class="method-pill" data-method="coverage"><span class="mp-icon" aria-hidden="true">ⓘ</span> GRTS 5-Year Panel</button>
+          </div>
           <p class="card-desc">Current release captures water chemistry, biological communities, physical habitat surveys, and targeted organic screening across the 1,600-site GRTS frame.</p>
         </div>
       </div>
@@ -463,7 +477,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
       <div class="card">
         <div class="card-head">
           <div>
-            <h2 class="card-title">Interactive England RSN Site Map</h2>
+            <div class="title-row">
+              <h2 class="card-title">Interactive England RSN Site Map</h2>
+              <button type="button" class="method-pill" data-method="map"><span class="mp-icon" aria-hidden="true">ⓘ</span> WGS84 Cosine Projection</button>
+            </div>
             <p class="card-desc">Click any site marker to inspect chemistry, ecology, habitat &amp; archetype profile.</p>
           </div>
         </div>
@@ -498,7 +515,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
       <div class="card">
         <div class="card-head">
           <div>
-            <h2 class="card-title">River Basin District (RBD) Comparison</h2>
+            <div class="title-row">
+              <h2 class="card-title">River Basin District (RBD) Comparison</h2>
+              <button type="button" class="method-pill" data-method="rbd"><span class="mp-icon" aria-hidden="true">ⓘ</span> Kruskal-Wallis H &amp; ε²</button>
+            </div>
             <p class="card-desc">Site-level medians with interquartile range (Q25–Q75). Dee (n=3) shown with low-n caveat; excluded from Kruskal-Wallis tests.</p>
           </div>
           <select id="rbd-metric">
@@ -521,7 +541,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
     <div class="card">
       <div class="card-head">
         <div>
-          <h2 class="card-title">Management Catchment Explorer (n ≥ 5 monitored sites)</h2>
+          <div class="title-row">
+            <h2 class="card-title">Management Catchment Explorer (n ≥ 5 monitored sites)</h2>
+            <button type="button" class="method-pill" data-method="mancat"><span class="mp-icon" aria-hidden="true">ⓘ</span> Catchment Medians n≥5</button>
+          </div>
           <p class="card-desc">Click any column header to sort. Highlights local hotspots (e.g. Mole, London, Colne) vs pristine upland catchments (e.g. Lune, Wear, South West Lakes).</p>
         </div>
         <input type="text" id="mc-search" placeholder="Search catchment or RBD…" style="min-width:220px;" />
@@ -553,7 +576,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
     <div class="card card-mb">
       <div class="card-head">
         <div>
-          <h2 class="card-title">Seasonal Pollution Regimes (Monthly Median &amp; IQR, 2021–2024)</h2>
+          <div class="title-row">
+            <h2 class="card-title">Seasonal Pollution Regimes (Monthly Median &amp; IQR, 2021–2024)</h2>
+            <button type="button" class="method-pill" data-method="seasonal"><span class="mp-icon" aria-hidden="true">ⓘ</span> Monthly Median &amp; IQR</button>
+          </div>
           <p class="card-desc">Contrasts summer low-flow point-source Orthophosphate peaks against winter high-flow diffuse Nitrate and autumn DOC flushing.</p>
         </div>
         <select id="seas-det"></select>
@@ -566,7 +592,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
       <div class="card">
         <div class="card-head">
           <div>
-            <h2 class="card-title">Panel_00 Paired Longitudinal Check (2021–2024)</h2>
+            <div class="title-row">
+              <h2 class="card-title">Panel_00 Paired Longitudinal Check (2021–2024)</h2>
+              <button type="button" class="method-pill" data-method="panel00"><span class="mp-icon" aria-hidden="true">ⓘ</span> Paired Friedman &amp; Theil-Sen</button>
+            </div>
             <p class="card-desc">Holds site composition strictly constant (n=92 sentinel sites sampled in all 4 years) to isolate inter-annual shifts from panel rotation.</p>
           </div>
           <select id="p00-det"></select>
@@ -578,7 +607,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
       <div class="card">
         <div class="card-head">
           <div>
-            <h2 class="card-title">All Panel_00 Friedman &amp; Theil-Sen Tests</h2>
+            <div class="title-row">
+              <h2 class="card-title">All Panel_00 Friedman &amp; Theil-Sen Tests</h2>
+              <button type="button" class="method-pill" data-method="panel00"><span class="mp-icon" aria-hidden="true">ⓘ</span> Paired Friedman &amp; Theil-Sen</button>
+            </div>
             <p class="card-desc">4 years is too short for structural trend claims; significant shifts primarily capture the 2022 summer drought vs wet 2023–2024.</p>
           </div>
         </div>
@@ -597,7 +629,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
       <div class="card">
         <div class="card-head">
           <div>
-            <h2 class="card-title">BLM Bioavailable Metals vs UK WFD AA EQS</h2>
+            <div class="title-row">
+              <h2 class="card-title">BLM Bioavailable Metals vs UK WFD AA EQS</h2>
+              <button type="button" class="method-pill" data-method="blm"><span class="mp-icon" aria-hidden="true">ⓘ</span> BLM Bioavailable AA EQS</button>
+            </div>
             <p class="card-desc">Site mean bioavailable concentrations (~281–283 monitored sites). Much lower exceedance than dissolved totals due to natural DOC binding.</p>
           </div>
         </div>
@@ -607,7 +642,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
       <div class="card">
         <div class="card-head">
           <div>
-            <h2 class="card-title">Metal Bioavailability Moderation by DOC</h2>
+            <div class="title-row">
+              <h2 class="card-title">Metal Bioavailability Moderation by DOC</h2>
+              <button type="button" class="method-pill" data-method="bioavail"><span class="mp-icon" aria-hidden="true">ⓘ</span> BLM/Diss. Ratio &amp; Spearman ρ</button>
+            </div>
             <p class="card-desc">Ratio of BLM Bioavailable to Dissolved metal concentration (median) and Spearman ρ with site DOC.</p>
           </div>
         </div>
@@ -620,7 +658,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
       <div class="card">
         <div class="card-head">
           <div>
-            <h2 class="card-title">Top Detected Organic Contaminants (LC-MS &amp; GC-MS)</h2>
+            <div class="title-row">
+              <h2 class="card-title">Top Detected Organic Contaminants (LC-MS &amp; GC-MS)</h2>
+              <button type="button" class="method-pill" data-method="screening"><span class="mp-icon" aria-hidden="true">ⓘ</span> Screened Denominators</button>
+            </div>
             <p class="card-desc">Detection frequency relative to total screened sites (281 GC-MS; 13 LC-MS). Semi-quantitative screen.</p>
           </div>
           <select id="chem-cat-filter">
@@ -633,7 +674,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
       <div class="card">
         <div class="card-head">
           <div>
-            <h2 class="card-title">Organic Detections by Chemical Use Class</h2>
+            <div class="title-row">
+              <h2 class="card-title">Organic Detections by Chemical Use Class</h2>
+              <button type="button" class="method-pill" data-method="screening"><span class="mp-icon" aria-hidden="true">ⓘ</span> Target DB Join (91.7%)</button>
+            </div>
             <p class="card-desc">44,288 detections matched to the Target Database (91.7% match rate; remaining 8.3% are library/non-target hits).</p>
           </div>
         </div>
@@ -646,7 +690,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
     <div class="card">
       <div class="card-head">
         <div>
-          <h2 class="card-title">Chemical Cocktail Richness vs Orthophosphate (Sewage Pressure Proxy)</h2>
+          <div class="title-row">
+            <h2 class="card-title">Chemical Cocktail Richness vs Orthophosphate (Sewage Pressure Proxy)</h2>
+            <button type="button" class="method-pill" data-method="cocktail"><span class="mp-icon" aria-hidden="true">ⓘ</span> Mixture Richness &amp; ρ</button>
+          </div>
           <p class="card-desc">Each point is a GC-MS screened site (n=281). Colour indicates macroinvertebrate WHPT ASPT health score.</p>
         </div>
         <div id="cocktail-corr-badges" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
@@ -661,7 +708,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
       <div class="card">
         <div class="card-head">
           <div>
-            <h2 class="card-title">PCA Hydrochemical Biplot &amp; K-Means Archetypes</h2>
+            <div class="title-row">
+              <h2 class="card-title">PCA Hydrochemical Biplot &amp; K-Means Archetypes</h2>
+              <button type="button" class="method-pill" data-method="pca"><span class="mp-icon" aria-hidden="true">ⓘ</span> PCA + K-Means k=4</button>
+            </div>
             <p class="card-desc">1,327 sites with complete 10-variable chemistry. PC1 (40.0%) tracks ionic/nutrient enrichment; PC2 (20.1%) tracks DOC/low-O₂ vs pH.</p>
           </div>
         </div>
@@ -671,7 +721,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
       <div class="card">
         <div class="card-head">
           <div>
-            <h2 class="card-title">Four English River Archetypes</h2>
+            <div class="title-row">
+              <h2 class="card-title">Four English River Archetypes</h2>
+              <button type="button" class="method-pill" data-method="pca"><span class="mp-icon" aria-hidden="true">ⓘ</span> Silhouette Selection</button>
+            </div>
             <p class="card-desc">Distinct chemical regimes mapped directly to ecological condition (WHPT ASPT) and physical modification (HMS).</p>
           </div>
         </div>
@@ -683,7 +736,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
     <div class="card card-mb">
       <div class="card-head">
         <div>
-          <h2 class="card-title">Chemistry, Metals &amp; Physical Habitat × Biological Health (Spearman ρ)</h2>
+          <div class="title-row">
+            <h2 class="card-title">Chemistry, Metals &amp; Physical Habitat × Biological Health (Spearman ρ)</h2>
+            <button type="button" class="method-pill" data-method="heatmap"><span class="mp-icon" aria-hidden="true">ⓘ</span> Spearman ρ + BH-FDR</button>
+          </div>
           <p class="card-desc">Site-level correlations across macroinvertebrates, macrophytes, and diatoms. Dots mark BH-FDR adjusted q &lt; 0.05 (•) and q &lt; 0.001 (••).</p>
         </div>
       </div>
@@ -694,7 +750,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
       <div class="card">
         <div class="card-head">
           <div>
-            <h2 class="card-title">Drivers of River Ecology: Chemistry vs Physical Habitat</h2>
+            <div class="title-row">
+              <h2 class="card-title">Drivers of River Ecology: Chemistry vs Physical Habitat</h2>
+              <button type="button" class="method-pill" data-method="models"><span class="mp-icon" aria-hidden="true">ⓘ</span> 5-Fold CV RF &amp; Ridge</button>
+            </div>
             <p class="card-desc">5-fold cross-validated Random Forest &amp; Ridge R² comparing feature blocks, plus permutation importance for the combined model.</p>
           </div>
           <div class="seg-group" id="model-toggle">
@@ -710,7 +769,10 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
       <div class="card">
         <div class="card-head">
           <div>
-            <h2 class="card-title">Riparian Land Use &amp; Invasive Non-Native Plants</h2>
+            <div class="title-row">
+              <h2 class="card-title">Riparian Land Use &amp; Invasive Non-Native Plants</h2>
+              <button type="button" class="method-pill" data-method="landuse"><span class="mp-icon" aria-hidden="true">ⓘ</span> Modal Land Use &amp; RHS</button>
+            </div>
             <p class="card-desc">Bankside land use strongly stratifies nutrient load, bed siltation, and habitat modification.</p>
           </div>
         </div>
@@ -749,10 +811,34 @@ def build_html(data_json_str: str, coast_json_str: str) -> str:
       </div>
     </div>
 
+    <div class="card card-mb prose">
+      <h3>Analytical Methods Overview</h3>
+      <p style="margin-bottom:8px;">Every chart and table in this dashboard carries an interactive <strong>ⓘ</strong> method badge — hover, focus, or tap any badge for test-specific parameters, denominators, and caveats. Summary of the core workflow:</p>
+      <div class="grid-2-eq" style="margin-bottom:0;">
+        <div>
+          <ul>
+            <li><strong>Site-Level Aggregation &amp; GRTS Control:</strong> National and regional summaries aggregate to site-level medians or means first so annually sampled <code>Panel_00</code> sentinel sites do not overweight spatial estimates.</li>
+            <li><strong>Left-Censored &lt;LOD Sensitivity:</strong> Values below limit of detection (39.55% of numeric records) are never dropped. Primary estimates use 0.5×LOD alongside explicit Lower (0) and Upper (LOD) bounds.</li>
+            <li><strong>Non-Parametric Spatial &amp; Longitudinal Tests:</strong> Regional differences across the 9 major RBDs (excluding Dee, n=3) use Kruskal-Wallis <em>H</em> and ε². Inter-annual shifts use paired Friedman χ² and Theil-Sen slopes across the 92 <code>Panel_00</code> sites sampled in all 4 years.</li>
+          </ul>
+        </div>
+        <div>
+          <ul>
+            <li><strong>True Screening Denominators:</strong> Organic contamination frequencies use total screened denominators from WIMS text flags (<code>det 4994</code>: 281 GC-MS sites; <code>det 7299</code>: 13 LC-MS sites), joined to the Target Database (91.7% match rate).</li>
+            <li><strong>Multivariate PCA &amp; K-Means Typology:</strong> Complete 10-variable site chemistry (n=1,327) is <code>log1p</code>-transformed on skewed positive determinands, z-standardised, reduced via PCA, and clustered with K-Means (k=4 selected via silhouette score and interpretability).</li>
+            <li><strong>Cross-Validated Ecological Variance Decomposition:</strong> Spearman rank correlations use Benjamini-Hochberg FDR adjustment (q<sub>FDR</sub>). Drivers of <code>WHPT ASPT</code> and <code>RMNI</code> are quantified via 5-fold CV Random Forest and Ridge regression across chemistry, habitat, and combined blocks, plus holdout permutation importances.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
     <div class="card card-mb">
       <div class="card-head">
         <div>
-          <h2 class="card-title">Complete Target Determinand Reference Table (Site-Level, 2021–2024)</h2>
+          <div class="title-row">
+            <h2 class="card-title">Complete Target Determinand Reference Table (Site-Level, 2021–2024)</h2>
+            <button type="button" class="method-pill" data-method="dettable"><span class="mp-icon" aria-hidden="true">ⓘ</span> 1,000× Bootstrap 95% CI</button>
+          </div>
           <p class="card-desc">Site medians with 1,000-iteration bootstrap 95% CI, IQR (Q25–Q75), P90, and % left-censored (&lt;LOD).</p>
         </div>
         <div class="ctrl-row" style="margin:0;">
@@ -841,15 +927,192 @@ const CAT_COLORS = {{
 }};
 
 const tt = $('#tooltip');
+let pinnedMethodPill = null;
+function positionTT(ev, anchorEl) {{
+  const pad = 12;
+  const w = tt.offsetWidth || 280;
+  const h = tt.offsetHeight || 110;
+  let ax, ay;
+  if (ev && typeof ev.clientX === 'number' && (ev.clientX !== 0 || ev.clientY !== 0)) {{
+    ax = ev.clientX; ay = ev.clientY;
+    let x = ax + 14, y = ay + 14;
+    if (x + w > window.innerWidth - pad) x = Math.max(pad, ax - w - 14);
+    if (y + h > window.innerHeight - pad) y = Math.max(pad, ay - h - 14);
+    tt.style.left = x + 'px';
+    tt.style.top = y + 'px';
+  }} else if (anchorEl) {{
+    const r = anchorEl.getBoundingClientRect();
+    let x = r.left;
+    let y = r.bottom + 8;
+    if (x + w > window.innerWidth - pad) x = Math.max(pad, window.innerWidth - w - pad);
+    if (y + h > window.innerHeight - pad) y = Math.max(pad, r.top - h - 8);
+    tt.style.left = x + 'px';
+    tt.style.top = y + 'px';
+  }}
+}}
 function showTT(ev, title, lines) {{
+  if (pinnedMethodPill) return;
+  tt.classList.remove('tt-wide');
   tt.innerHTML = `<div class="tt-title">${{esc(title)}}</div>` + lines.map(l => `<div class="tt-muted">${{l}}</div>`).join('');
   tt.style.display = 'block';
-  const x = Math.min(ev.clientX + 14, window.innerWidth - 295);
-  const y = Math.min(ev.clientY + 14, window.innerHeight - 130);
-  tt.style.left = x + 'px';
-  tt.style.top = y + 'px';
+  positionTT(ev, null);
 }}
-function hideTT() {{ tt.style.display = 'none'; }}
+function hideTT() {{
+  if (pinnedMethodPill) return;
+  tt.style.display = 'none';
+  tt.classList.remove('tt-wide');
+}}
+
+const METHODS = {{
+  benchmarks: {{
+    title: 'Indicative Screening Benchmarks & <LOD Bounds',
+    what: 'Site-level mean/percentile exceedance rates across 1,381–1,382 water quality sites (272–283 for herbicides/BLM metals).',
+    how: 'Left-censored (<LOD) values are retained via three substitution bounds: Lower = 0, Mid = 0.5×LOD (primary), Upper = 1.0×LOD. PO₄ uses site-mean alkalinity stratification (<50: 0.05; 50–200: 0.07; >200 mg/L CaCO₃: 0.10 mg/L P); NH₄ uses site P90 (>0.30 or 0.60 mg/L N); DO uses site P10 (<60% / <70%); pH uses P5 <6.0 or P95 >9.0.',
+    caveat: 'Indicative screening thresholds only — not statutory WFD classifications (Data Dictionary Caveat #8). Elevated matrix LODs (>0.1 µg/L) inflate mid/upper AMPA & Glyphosate bounds.',
+  }},
+  stressors: {{
+    title: 'Multi-Stressor Co-Exceedance Index',
+    what: 'Counts how many of 5 core water-quality benchmarks each site fails simultaneously (0 to 5).',
+    how: 'Computed on the 1,381 sites with complete site-level records across: PO₄ (alk-stratified mean), NO₃ (mean >5.0 mg/L N), NH₄ (alk-stratified P90), DO (P10 <60%), and pH (P5 <6.0 or P95 >9.0), using Mid (0.5×LOD) substitution.',
+    caveat: 'Unweighted count; highlights co-occurring nutrient/oxygen pressures rather than composite toxicological risk.',
+  }},
+  coverage: {{
+    title: 'GRTS Rotating 5-Year Panel Design',
+    what: 'Shows realised 2021–2024 site coverage across the 1,600-site England RSN monitoring frame.',
+    how: 'The network uses a Generalised Random Tessellation Stratified (GRTS) equal-probability design across Panels 00–10. Panel_00 (100 sites) is sampled annually; rotating panels build full spatial coverage over 5 years.',
+    caveat: 'Partial 4-year release (1,384 WQ sites; 1,057 RHS sites). Excludes watercourses outside the sampling domain (e.g., canals).',
+  }},
+  map: {{
+    title: 'WGS84 Cosine-Latitude Map Projection',
+    what: 'Plots 1,382 monitored RSN sites (valid WGS84 coords + PO₄) over Natural Earth simplified coastlines.',
+    how: 'Equirectangular projection corrected by cos(52.8°) to preserve England’s true east–west aspect ratio with zero external tile/CDN dependencies. Marker values show 2021–2024 site-level medians (stressor count uses 5-benchmark sum).',
+    caveat: 'When filtered to a single RBD, dimmed non-selected sites ignore clicks so only active sites open the detail drawer.',
+  }},
+  rbd: {{
+    title: 'Regional Comparison: Kruskal-Wallis H & ε²',
+    what: 'Compares site-level distributions (median & Q25–Q75 IQR) across England’s 10 River Basin Districts.',
+    how: 'Non-parametric Kruskal-Wallis H-test evaluates differences across the 9 major RBDs (excluding Dee, n=3). Effect size ε² = (H − k + 1) / (N − k). Lat/lon gradients use Spearman rank correlation (ρ).',
+    caveat: 'Per Data Dictionary Caveat #7, sub-national disaggregation carries lower power. Dee (n=3) is displayed for transparency only.',
+  }},
+  mancat: {{
+    title: 'Management Catchment Aggregation (n ≥ 5)',
+    what: 'Ranks Environment Agency Management Catchments by site-level chemistry, ecology, and habitat medians.',
+    how: 'Each site is aggregated to its 2021–2024 median first (preventing annual Panel_00 sites from skewing catchment means), then summarised across catchments with at least 5 monitored WQ sites.',
+    caveat: 'Small catchments (n = 5–10) have wider uncertainty than large RBDs; treat extreme rankings as screening leads.',
+  }},
+  seasonal: {{
+    title: 'Monthly & Seasonal Hydrochemical Regimes',
+    what: 'Characterises intra-annual cycling using pooled monthly medians and interquartile ranges (Q25–Q75).',
+    how: 'Samples (2021–2024, Mid 0.5×LOD) are grouped by calendar month (1–12) and meteorological season: Winter (DJF), Spring (MAM), Summer (JJA), Autumn (SON).',
+    caveat: 'Pooled across all sampled sites, so seasonal panel composition can vary slightly; use Panel_00 for strict year-on-year comparisons.',
+  }},
+  panel00: {{
+    title: 'Paired Longitudinal Analysis (Panel_00)',
+    what: 'Isolates 2021–2024 inter-annual changes while holding site composition strictly constant (n=92 sentinel sites).',
+    how: 'Restricted to Panel_00 sites sampled in all 4 years. Applies the non-parametric paired Friedman χ² test across annual site medians and computes per-site Theil-Sen slopes (% increasing/decreasing). Also plots Summer (JJA) medians separately to highlight 2022 drought dilution.',
+    caveat: 'Four years captures climate variability (2022 drought/heatwave vs wet 2023–2024), not long-term structural trends.',
+  }},
+  blm: {{
+    title: 'BLM Bioavailable Metals vs UK WFD AA EQS',
+    what: 'Assesses bioavailable fractions of Cu, Zn, Ni, Pb, and Mn against UK WFD Annual Average EQS values.',
+    how: 'Uses Environment Agency Biotic Ligand Model (BLM) determinands (codes 4821, 4822, 3878, 3377, 4820) aggregated to site means across ~281–283 monitored sites, tested against AA EQS: Cu 1.0, Zn 10.9, Ni 4.0, Pb 1.2, Mn 123 µg/L.',
+    caveat: 'Bioavailable metal data cover a subset of the RSN (~20% of sites) rather than the full 1,600-site network.',
+  }},
+  bioavail: {{
+    title: 'DOC Moderation of Metal Bioavailability',
+    what: 'Quantifies how Dissolved Organic Carbon (DOC), alkalinity, and pH reduce bioavailable metal fractions.',
+    how: 'Computes the site-level ratio (BLM bioavailable median ÷ dissolved total median, capped at 2.0) and correlates it against site median DOC and alkalinity using Spearman rank correlation (ρ).',
+    caveat: 'Observational cross-site correlation confirms organic complexation chemistry (especially for Cu, Pb, Zn, Ni) rather than experimental dosing.',
+  }},
+  screening: {{
+    title: 'LC-MS / GC-MS Semi-Quantitative Screening',
+    what: 'Reports organic contaminant detection frequencies and chemical use classes across screened RSN sites.',
+    how: 'Uses true screened denominators from WIMS text flags (det 4994: 281 GC-MS sites, 3,918 samples; det 7299: 13 LC-MS sites, 163 samples) rather than detection-only rows. Detections (44,288 rows) are joined to the Target Database on (method, CAS) with a 91.7% match rate.',
+    caveat: 'Semi-quantitative screens are only matched against target/library spectra; the unmatched 8.3% are tentatively identified non-target GC-MS library hits (e.g., TCPP).',
+  }},
+  cocktail: {{
+    title: 'Chemical Cocktail Richness & Correlations',
+    what: 'Counts unique organic compounds detected per GC-MS screened site (n=281, including 4 zero-detection sites).',
+    how: 'Site-level compound counts are correlated via Spearman ρ against median Chloride, Orthophosphate, Nitrate, Ammoniacal N, and macroinvertebrate WHPT ASPT scores.',
+    caveat: 'Richness counts compound diversity equally regardless of individual potency or concentration; it proxies cumulative urban/sewage exposure.',
+  }},
+  pca: {{
+    title: 'PCA & K-Means Hydrochemical Typology',
+    what: 'Groups England’s rivers into 4 objective chemical archetypes across 1,327 complete-chemistry sites.',
+    how: 'Uses 10 site-median variables (log1p-transformed for skewed positive concentrations, then z-standardised). PCA extracts orthogonal axes (PC1–PC3 = 70.3% variance); K-Means (n_init=25) evaluated k=3–6 by silhouette score (selected k=4, sil=0.191 for interpretability).',
+    caveat: 'Archetype labels are data-driven summaries of cluster centroids; boundary sites transition continuously between types.',
+  }},
+  heatmap: {{
+    title: 'Spearman Rank Matrix with BH-FDR Correction',
+    what: 'Maps monotonic associations between 13 chemistry/metal/habitat pressures and 8 biological indicators.',
+    how: 'Computes pairwise site-level Spearman ρ across valid site overlaps (n ≥ 30) and adjusts all p-values using Benjamini-Hochberg False Discovery Rate (q_FDR). Markers indicate q < 0.05 (•) and q < 0.001 (••).',
+    caveat: 'Monotonic association does not isolate causation because lowland geography, nutrients, and channel modification co-vary.',
+  }},
+  models: {{
+    title: '5-Fold CV Random Forest & Ridge Variance Decomposition',
+    what: 'Compares how well chemistry, physical habitat/silt, or both jointly predict WHPT ASPT (n=959) and RMNI (n=921).',
+    how: '5-fold shuffled cross-validation evaluates Random Forest (200 trees, max_depth=12, min_samples_leaf=4) and Ridge regression (α=10, log1p+z-scaled). Feature importances use holdout permutation importance (15 repeats, Combined RF).',
+    caveat: 'Correlated predictors (e.g., Conductivity and Alkalinity) can share permutation importance; focus on Chemistry vs Habitat block gains.',
+  }},
+  landuse: {{
+    title: 'Modal Riparian Land Use & RHS Invasives',
+    what: 'Summarises water chemistry, ecology, and channel modification across dominant bankside land-use types.',
+    how: 'Assigns each site its modal Biosys primary_land_use class (first primary descriptor grouped into 9 classes, n ≥ 15 sites). Invasive plant prevalence aggregates RHS bankface/banktop presence (PRESENT or EXTENSIVE) across 1,057 ACCEPTED reaches.',
+    caveat: 'Bankside land use describes the immediate riparian corridor, not the entire upstream catchment area.',
+  }},
+  dettable: {{
+    title: 'Site-Level Summary & 1,000× Bootstrap 95% CI',
+    what: 'Reference statistics across all 32 target determinands (core chemistry, BLM/dissolved metals, herbicides).',
+    how: 'Aggregates to site medians (Mid 0.5×LOD) first, then computes P25, Median, P75, P90, and non-parametric 95% confidence intervals via 1,000 bootstrap resamples of sites (fixed seed=42).',
+    caveat: 'Determinands with high % <LOD (e.g., herbicides, trace metals) are sensitive to censoring; review LOD shifts in the QA audit.',
+  }},
+}};
+
+function showMethodTT(ev, pillEl) {{
+  const m = METHODS[pillEl.dataset.method];
+  if (!m) return;
+  tt.classList.add('tt-wide');
+  tt.innerHTML =
+    `<div class="tt-title">${{esc(m.title)}}</div>` +
+    `<div class="tt-section"><span class="tt-k">Method</span>${{esc(m.what)}}</div>` +
+    `<div class="tt-section"><span class="tt-k">Details</span>${{esc(m.how)}}</div>` +
+    `<div class="tt-caveat"><strong>Caveat:</strong> ${{esc(m.caveat)}}</div>`;
+  tt.style.display = 'block';
+  positionTT(ev, pillEl);
+}}
+
+function initMethodTooltips() {{
+  $$('.method-pill').forEach(pill => {{
+    pill.setAttribute('aria-label', `Methodology info: ${{METHODS[pill.dataset.method]?.title || pill.textContent.trim()}}`);
+    pill.addEventListener('mouseenter', ev => {{ if (!pinnedMethodPill || pinnedMethodPill === pill) showMethodTT(ev, pill); }});
+    pill.addEventListener('mousemove', ev => {{ if (!pinnedMethodPill) positionTT(ev, pill); }});
+    pill.addEventListener('mouseleave', () => {{ if (!pinnedMethodPill) hideTT(); }});
+    pill.addEventListener('focus', () => {{ if (!pinnedMethodPill) showMethodTT(null, pill); }});
+    pill.addEventListener('blur', () => {{ if (!pinnedMethodPill) hideTT(); }});
+    pill.addEventListener('click', ev => {{
+      ev.stopPropagation();
+      if (pinnedMethodPill === pill) {{
+        pinnedMethodPill = null;
+        hideTT();
+      }} else {{
+        pinnedMethodPill = pill;
+        showMethodTT(null, pill);
+      }}
+    }});
+  }});
+  document.addEventListener('click', () => {{
+    if (pinnedMethodPill) {{
+      pinnedMethodPill = null;
+      hideTT();
+    }}
+  }});
+  document.addEventListener('keydown', ev => {{
+    if (ev.key === 'Escape' && pinnedMethodPill) {{
+      pinnedMethodPill = null;
+      hideTT();
+    }}
+  }});
+}}
 
 function lerpColor(t, stops) {{
   const c = Math.max(0, Math.min(1, t));
@@ -873,6 +1136,8 @@ const PAL_DIV = [[0,[184,59,59]], [0.5,[242,244,243]], [1,[15,110,110]]];
 // ---------- Tab Routing ----------
 $$('.tab-btn').forEach(btn => {{
   btn.addEventListener('click', () => {{
+    pinnedMethodPill = null;
+    hideTT();
     $$('.tab-btn').forEach(b => b.classList.remove('active'));
     $$('.tab-panel').forEach(p => p.classList.remove('active'));
     btn.classList.add('active');
@@ -1792,6 +2057,7 @@ renderContaminants();
 renderEcology();
 renderDetTable();
 renderQA();
+initMethodTooltips();
 </script>
 </body>
 </html>
