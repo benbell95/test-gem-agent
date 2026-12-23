@@ -1,0 +1,691 @@
+compound,method,category,in_target_db,n_detections,n_sites,pct_screened_sites,pct_screened_samples,median_ug_l,p90_ug_l
+Fluoranthene,GCMS,PAHs,True,2241,265,94.3,57.2,0.006,0.026
+Pyrene,GCMS,PAHs,True,2228,265,94.3,56.9,0.004,0.018
+Caffeine,GCMS,Pharmaceuticals & Veterinary,True,2106,255,90.7,53.8,0.044,0.156
+"N,N-Diethyl-m-toluamide",GCMS,"Sewage, Lifestyle & Personal Care",True,1547,236,84.0,39.5,0.025,0.1748
+Diphenyl sulfone,GCMS,Pesticides & Herbicides,True,1105,221,78.6,28.2,0.007,0.04
+1-chloro 2-propanol phosphate(3:1),GCMS,Flame Retardants & Plasticisers,False,1079,153,54.4,27.5,0.1,0.323
+Chrysene,GCMS,PAHs,True,1052,224,79.7,26.9,0.007,0.0229
+Benz[a]anthracene,GCMS,PAHs,True,1022,223,79.4,26.1,0.008,0.028
+"N,N,N',N'-Tetraacetylethylenediamine",GCMS,"Sewage, Lifestyle & Personal Care",True,937,159,56.6,23.9,0.065,0.244
+"Ethanone, 1,1'-(1,4-phenylene)bis-",GCMS,"Industrial, Solvents & Surfactants",False,888,154,54.8,22.7,0.04,0.22
+"2,4,7,9-Tetramethyl-5-decyne-4,7-diol",GCMS,"Industrial, Solvents & Surfactants",True,873,207,73.7,22.3,0.063,0.3332
+Bis(1-chloro-2-propyl) (3-chloro-1-propyl) phosphate,GCMS,Flame Retardants & Plasticisers,False,672,141,50.2,17.2,0.03,0.08
+Crotamiton,GCMS,"Sewage, Lifestyle & Personal Care",True,649,104,37.0,16.6,0.033,0.1122
+"2,4,6-Tribromophenol",GCMS,Pesticides & Herbicides,True,630,149,53.0,16.1,0.011,0.025
+Carbamazepine,GCMS,Pharmaceuticals & Veterinary,True,608,79,28.1,15.5,0.064,0.2555
+Tri-(2-chloroethyl) phosphate,GCMS,Flame Retardants & Plasticisers,True,598,132,47.0,15.3,0.04,0.1545
+"Tris (1,3-dichloroisopropyl) phosphate",GCMS,Flame Retardants & Plasticisers,True,592,140,49.8,15.1,0.023,0.0619
+Benzenesulfonanilide,GCMS,"Industrial, Solvents & Surfactants",True,587,122,43.4,15.0,0.016,0.0514
+Sulfur (S8),GCMS,Pesticides & Herbicides,True,566,170,60.5,14.4,0.009,0.0325
+Triallate,GCMS,Pesticides & Herbicides,True,565,115,40.9,14.4,0.011,0.0574
+Gabapentin,GCMS,Pharmaceuticals & Veterinary,True,546,90,32.0,13.9,0.021,0.072
+"Benzenesulfonamide, 4-methyl",GCMS,"Industrial, Solvents & Surfactants",True,424,106,37.7,10.8,0.2445,0.7388
+Geosmin,GCMS,Other / Unclassified,True,403,150,53.4,10.3,0.008,0.023
+1H-Benzotriazole,GCMS,"Industrial, Solvents & Surfactants",True,372,102,36.3,9.5,0.8765,2.79
+"9,10-Anthraquinone",GCMS,"Industrial, Solvents & Surfactants",True,352,123,43.8,9.0,0.001,0.004
+Triphenyl phosphate (TPPA),GCMS,Flame Retardants & Plasticisers,True,320,163,58.0,8.2,0.5455,1.4
+Benzo[b]fluoranthene,GCMS,PAHs,True,318,128,45.6,8.1,0.02,0.062
+Benzo[k]fluoranthene,GCMS,PAHs,True,318,129,45.9,8.1,0.014,0.0463
+2-methoxynaphthalene ,GCMS,"Industrial, Solvents & Surfactants",True,316,103,36.7,8.1,0.003,0.0095
+Fipronil,GCMS,Pesticides & Herbicides,True,313,69,24.6,8.0,0.027,0.0716
+Cyclohexanone,GCMS,"Industrial, Solvents & Surfactants",True,301,127,45.2,7.7,0.043,0.085
+Chloroxylenol,GCMS,Other / Unclassified,True,289,89,31.7,7.4,0.021,0.094
+Benzo[a]pyrene,GCMS,PAHs,True,284,111,39.5,7.2,0.016,0.0437
+"Benzenesulfonamide, N-butyl",GCMS,Other / Unclassified,True,281,87,31.0,7.2,0.299,0.987
+Propyzamide (Pronamide),GCMS,Pesticides & Herbicides,True,276,92,32.7,7.0,0.0265,0.214
+Cholesterol,GCMS,Other / Unclassified,True,271,111,39.5,6.9,4.8,20.0
+Camphor,GCMS,Pesticides & Herbicides,True,267,108,38.4,6.8,0.008,0.014
+"Ethanone,1-(4-(1-hydroxy-1-methylethyl)phenyl)-",GCMS,"Industrial, Solvents & Surfactants",False,259,117,41.6,6.6,0.04,0.17
+Flufenacet (Fluthiamide) (BAY FOE 5043),GCMS,Pesticides & Herbicides,True,252,94,33.5,6.4,0.017,0.1376
+2(3H)-Benzothiazolone,GCMS,Other / Unclassified,True,233,84,29.9,5.9,0.26,1.0
+Octocrylene,GCMS,"Sewage, Lifestyle & Personal Care",True,232,111,39.5,5.9,0.04,0.1763
+"2,6-Dichlorobenzamide",GCMS,Pesticides & Herbicides,True,229,51,18.1,5.8,0.1,0.3142
+Coumarin,GCMS,"Sewage, Lifestyle & Personal Care",True,224,119,42.3,5.7,0.014,0.0424
+Tributyl phosphate,GCMS,Flame Retardants & Plasticisers,True,222,63,22.4,5.7,0.022,0.0729
+Diflufenican,GCMS,Pesticides & Herbicides,True,219,83,29.5,5.6,0.023,0.0942
+"Cyclopenta[g]-2-benzopyran, 1,3,4,6,7,8-hexahydro-4,6,6,7,8,8-hexameth",GCMS,"Sewage, Lifestyle & Personal Care",False,219,45,16.0,5.6,0.04,0.134
+Terpineol,GCMS,Other / Unclassified,True,214,100,35.6,5.5,0.019,0.0631
+bis(2-ethylhexyl)phthalate (DEHP),GCMS,Flame Retardants & Plasticisers,True,199,122,43.4,5.1,4.0,9.8
+Bentazone,GCMS,Pesticides & Herbicides,True,187,47,16.7,4.8,0.025,0.0838
+Phenanthrene,GCMS,PAHs,True,184,81,28.8,4.7,0.015,0.035
+Dimethyl phthalate,GCMS,Flame Retardants & Plasticisers,True,183,94,33.5,4.7,0.051,0.1358
+Diclofenac artifact,GCMS,Pharmaceuticals & Veterinary,True,182,46,16.4,4.6,0.08,0.2324
+Bis(2-ethylhexyl) adipate (DEHA),GCMS,Flame Retardants & Plasticisers,True,182,104,37.0,4.6,0.0545,0.1269
+"1,4 Dioxane",GCMS,Other / Unclassified,True,180,61,21.7,4.6,0.165,0.3902
+Benzo[ghi]perylene,GCMS,PAHs,True,178,87,31.0,4.5,0.018,0.0503
+Lidocaine (Diocaine),GCMS,Pharmaceuticals & Veterinary,True,176,45,16.0,4.5,0.0815,0.184
+"Butanedioic acid, dimethyl ester",GCMS,Pharmaceuticals & Veterinary,True,174,89,31.7,4.4,0.023,0.3129
+Terbutryn,GCMS,Pesticides & Herbicides,True,174,46,16.4,4.4,0.008,0.0237
+Prosulfocarb,GCMS,Pesticides & Herbicides,True,169,88,31.3,4.3,0.017,0.068
+Anthracene,GCMS,PAHs,True,162,73,26.0,4.1,0.004,0.0089
+Dibromomethane,GCMS,"Industrial, Solvents & Surfactants",True,159,61,21.7,4.1,0.005,0.013
+1H-Benzotriazole-5-methyl,GCMS,"Industrial, Solvents & Surfactants",True,156,44,15.7,4.0,0.18,0.443
+Indane,GCMS,Other / Unclassified,True,148,92,32.7,3.8,0.003,0.009
+Bromoform,GCMS,"Industrial, Solvents & Surfactants",True,141,54,19.2,3.6,0.045,0.133
+Carbazole,GCMS,"Industrial, Solvents & Surfactants",True,140,65,23.1,3.6,0.003,0.01
+Perfluorobutane sulfonate,LCMS,"Industrial, Solvents & Surfactants",True,135,13,100.0,82.8,,
+Sucralose,LCMS,"Sewage, Lifestyle & Personal Care",True,134,13,100.0,82.2,0.965,10.0
+Saccharin,LCMS,Pharmaceuticals & Veterinary,True,133,13,100.0,81.6,0.063,0.236
+Homosalate,GCMS,"Sewage, Lifestyle & Personal Care",True,131,84,29.9,3.3,0.039,0.144
+Acesulfame (Acesulfame-K),LCMS,"Sewage, Lifestyle & Personal Care",True,128,13,100.0,78.5,1.0,3.13
+Fipronil,LCMS,Pesticides & Herbicides,True,126,13,100.0,77.3,0.0016,0.0097
+Cotinine,LCMS,Pharmaceuticals & Veterinary,True,124,13,100.0,76.1,0.01,0.0348
+"2,4-Di-tert-butylphenol",GCMS,Other / Unclassified,True,124,76,27.0,3.2,0.062,0.2522
+Perfluoro Octanoic Acid,LCMS,"Industrial, Solvents & Surfactants",True,121,13,100.0,74.2,,
+Caprolactam,GCMS,Other / Unclassified,True,120,71,25.3,3.1,0.5215,2.72
+Perfluorohexane sulfonate,LCMS,"Industrial, Solvents & Surfactants",True,120,13,100.0,73.6,,
+Trichloroethylene,GCMS,"Industrial, Solvents & Surfactants",True,119,51,18.1,3.0,0.014,0.0454
+Acenaphthene,GCMS,PAHs,True,118,58,20.6,3.0,0.005,0.011
+Metaldehyde,GCMS,Pesticides & Herbicides,True,116,43,15.3,3.0,0.0365,0.0895
+Clopidol,LCMS,Pharmaceuticals & Veterinary,True,111,12,92.3,68.1,0.0006,0.0014
+Lamotrigine,LCMS,Pharmaceuticals & Veterinary,True,111,12,92.3,68.1,0.0046,0.11
+Metformin,LCMS,Pharmaceuticals & Veterinary,True,110,13,100.0,67.5,0.43,1.6
+"Indeno[1,2,3-cd]pyrene",GCMS,PAHs,True,108,64,22.8,2.8,0.0365,0.1166
+2-Ethylhexldiphenyl phosphate,GCMS,Flame Retardants & Plasticisers,True,104,42,14.9,2.7,0.0215,0.0608
+Griseofulvin,LCMS,Pesticides & Herbicides,True,104,12,92.3,63.8,0.0006,0.0016
+Atrazine,GCMS,Pesticides & Herbicides,True,103,22,7.8,2.6,0.006,0.0098
+Perfluorooctane sulfonate (PFOS),LCMS,"Industrial, Solvents & Surfactants",True,101,13,100.0,62.0,,
+Ethofumesate,GCMS,Pesticides & Herbicides,True,101,40,14.2,2.6,0.011,0.081
+Perfluoro Hexanoic Acid,LCMS,"Industrial, Solvents & Surfactants",True,99,13,100.0,60.7,,
+Benzophenone-3,GCMS,"Sewage, Lifestyle & Personal Care",True,99,62,22.1,2.5,0.024,0.1602
+Propyzamide (Pronamide),LCMS,Pesticides & Herbicides,True,98,11,84.6,60.1,0.0044,0.0571
+Tramadol,LCMS,Pharmaceuticals & Veterinary,True,97,13,100.0,59.5,0.0065,0.046
+Ibuprofen,LCMS,Pharmaceuticals & Veterinary,True,93,13,100.0,57.1,0.022,0.328
+Flufenacet (Fluthiamide) (BAY FOE 5043),LCMS,Pesticides & Herbicides,True,92,11,84.6,56.4,0.004,0.118
+Metazachlor,GCMS,Pesticides & Herbicides,True,92,36,12.8,2.3,0.019,0.2085
+Chloridazon-desphenyl-methyl,LCMS,Pesticides & Herbicides,True,92,10,76.9,56.4,0.004,0.0289
+Boscalid (Nicobifen),LCMS,Pesticides & Herbicides,True,91,10,76.9,55.8,0.0026,0.036
+Diuron,LCMS,Pesticides & Herbicides,True,90,11,84.6,55.2,0.0005,0.0049
+1(3H)-Isobenzofuranone,GCMS,"Industrial, Solvents & Surfactants",True,90,58,20.6,2.3,0.007,0.0311
+Melamine,LCMS,Other / Unclassified,True,88,12,92.3,54.0,0.14,0.972
+MCPP / Mecoprop,LCMS,Pesticides & Herbicides,True,87,11,84.6,53.4,0.016,0.462
+Benzophenone,GCMS,"Industrial, Solvents & Surfactants",True,86,33,11.7,2.2,0.043,0.0605
+Acetaminophen (Paracetemol),LCMS,Pharmaceuticals & Veterinary,True,85,13,100.0,52.1,0.013,0.112
+Acetophenone,GCMS,Other / Unclassified,True,85,46,16.4,2.2,0.046,0.0868
+Vanillin,GCMS,Other / Unclassified,True,84,63,22.4,2.1,0.026,0.0705
+Diazinon (Dimpylate),GCMS,Pesticides & Herbicides,True,84,40,14.2,2.1,0.01,0.0507
+Triphenylphosphine oxide,GCMS,Flame Retardants & Plasticisers,True,84,38,13.5,2.1,0.038,0.0709
+Clomazone,GCMS,Pesticides & Herbicides,True,83,40,14.2,2.1,0.008,0.026
+Propiconazole,LCMS,Pesticides & Herbicides,True,83,12,92.3,50.9,0.0011,0.0048
+Fipronil sulfon (M & B 46136),LCMS,Pesticides & Herbicides,True,83,13,100.0,50.9,0.0011,0.0049
+Epoxiconazole (BAS 480F),LCMS,Pesticides & Herbicides,True,82,10,76.9,50.3,0.0014,0.0138
+Desthio-Prothioconazole,LCMS,Pesticides & Herbicides,True,81,12,92.3,49.7,0.0027,0.016
+Perfluoro Heptanoic Acid,LCMS,"Industrial, Solvents & Surfactants",True,78,13,100.0,47.9,,
+Azoxystrobin,LCMS,Pesticides & Herbicides,True,78,11,84.6,47.9,0.006,0.0233
+Perfluoro Pentanoic Acid,LCMS,"Industrial, Solvents & Surfactants",True,73,11,84.6,44.8,,
+2-Ethylhexyl salicylate,GCMS,Other / Unclassified,True,73,58,20.6,1.9,0.017,0.0346
+2-tert-Butylcyclohexanone,GCMS,"Sewage, Lifestyle & Personal Care",True,73,26,9.3,1.9,0.003,0.008
+Acenaphthylene,GCMS,PAHs,True,72,42,14.9,1.8,0.002,0.005
+Dimethenamid (SAN 582H),GCMS,Pesticides & Herbicides,True,72,27,9.6,1.8,0.0175,0.1451
+Tebuconazole (Terbuconazole),GCMS,Pesticides & Herbicides,True,71,38,13.5,1.8,0.016,0.066
+Pendimethalin (Penoxalin),GCMS,Pesticides & Herbicides,True,71,49,17.4,1.8,0.024,0.105
+Isopropyl palmitate,GCMS,Other / Unclassified,True,70,52,18.5,1.8,0.232,0.3805
+Dibromoacetonitrile,GCMS,Other / Unclassified,True,70,31,11.0,1.8,0.009,0.0151
+Sotalol,LCMS,Pharmaceuticals & Veterinary,True,69,8,61.5,42.3,0.009,0.164
+Chlorodibromomethane,GCMS,"Industrial, Solvents & Surfactants",True,69,24,8.5,1.8,0.065,0.198
+Clothianidin,LCMS,Pesticides & Herbicides,True,69,8,61.5,42.3,0.0048,0.0102
+Bromodichloromethane,GCMS,"Industrial, Solvents & Surfactants",True,68,23,8.2,1.7,0.07,0.2161
+Carbamazepine,LCMS,Pharmaceuticals & Veterinary,True,67,11,84.6,41.1,0.0067,0.1118
+2-Ethylhexanoic acid,GCMS,Other / Unclassified,True,64,48,17.1,1.6,0.26,0.9076
+Atrazine-desethyl (Desethylatrazine),GCMS,Pesticides & Herbicides,True,64,13,4.6,1.6,0.0205,0.032
+Fexofenadine,LCMS,Pharmaceuticals & Veterinary,True,63,8,61.5,38.7,0.012,0.356
+Venlafaxine,LCMS,Pharmaceuticals & Veterinary,True,63,11,84.6,38.7,0.011,0.324
+Bisphenol A (BPA),GCMS,Other / Unclassified,True,62,44,15.7,1.6,0.083,0.2335
+Boscalid (Nicobifen),GCMS,Pesticides & Herbicides,True,62,30,10.7,1.6,0.06,0.1958
+Diclofenac,LCMS,Pharmaceuticals & Veterinary,True,61,11,84.6,37.4,0.015,0.53
+Atenolol,LCMS,Pharmaceuticals & Veterinary,True,61,10,76.9,37.4,0.0035,0.13
+"2,4-D / 2,4-Dichlorophenoxyacetic acid",LCMS,Pesticides & Herbicides,True,60,13,100.0,36.8,0.0255,0.213
+Gabapentin,LCMS,Pharmaceuticals & Veterinary,True,60,10,76.9,36.8,0.13,0.391
+2-(Methylmercapto)benzothiazole,GCMS,"Industrial, Solvents & Surfactants",False,58,21,7.5,1.5,0.03,0.203
+Isopropyl myristate,GCMS,Other / Unclassified,True,58,52,18.5,1.5,0.055,0.0975
+Triclosan,LCMS,Other / Unclassified,True,58,13,100.0,35.6,0.0019,0.0062
+"1,4,5,6,7,7-Hexachloro-5-norbornene-2,3-dicarboxylic acid",LCMS,Flame Retardants & Plasticisers,True,57,11,84.6,35.0,0.019,0.073
+Triallate,LCMS,Pesticides & Herbicides,True,56,8,61.5,34.4,0.0165,0.155
+Lidocaine (Diocaine),LCMS,Pharmaceuticals & Veterinary,True,56,10,76.9,34.4,0.0029,0.078
+Tebuconazole (Terbuconazole),LCMS,Pesticides & Herbicides,True,56,9,69.2,34.4,0.0076,0.031
+Octyl-methoxycinnamate,GCMS,"Sewage, Lifestyle & Personal Care",True,55,39,13.9,1.4,0.021,0.047
+Codeine,LCMS,Other / Unclassified,True,54,10,76.9,33.1,0.0092,0.1056
+Clopidogrel,LCMS,Other / Unclassified,True,54,10,76.9,33.1,0.0008,0.0418
+Amantadine,LCMS,Pharmaceuticals & Veterinary,True,53,9,69.2,32.5,0.0013,0.0388
+alpha Isomethyl Lonone,GCMS,"Sewage, Lifestyle & Personal Care",True,53,32,11.4,1.4,0.008,0.0252
+Nicotine,GCMS,Pesticides & Herbicides,True,52,25,8.9,1.3,0.0475,0.1592
+Fluoxastrobin,LCMS,Pesticides & Herbicides,True,52,8,61.5,31.9,0.0017,0.0043
+"2,4,5-Trichlorophenol",GCMS,Pesticides & Herbicides,True,52,34,12.1,1.3,0.003,0.006
+p-cresol (4-methylphenol),GCMS,Other / Unclassified,True,51,42,14.9,1.3,0.017,0.418
+Fludioxonil,LCMS,Pesticides & Herbicides,True,51,9,69.2,31.3,0.0005,0.0023
+Iohexol,LCMS,Other / Unclassified,True,51,7,53.8,31.3,0.011,0.075
+Terbutryn,LCMS,Pesticides & Herbicides,True,51,6,46.2,31.3,0.004,0.02
+"2,6-Dichlorobenzamide",LCMS,Pesticides & Herbicides,True,50,10,76.9,30.7,0.0031,0.0153
+Isophorone,GCMS,"Industrial, Solvents & Surfactants",True,50,33,11.7,1.3,0.006,0.0186
+Indene,GCMS,"Industrial, Solvents & Surfactants",True,49,26,9.3,1.3,0.002,0.005
+Aniline,GCMS,Other / Unclassified,True,49,23,8.2,1.3,0.007,0.021
+Bentazone,LCMS,Pesticides & Herbicides,True,49,5,38.5,30.1,0.086,0.18
+Naphthalene,GCMS,PAHs,True,49,30,10.7,1.3,0.014,0.0494
+Bicalutamide,LCMS,Other / Unclassified,True,48,7,53.8,29.4,0.0016,0.0123
+Perfluoropentane sulfonate,LCMS,"Industrial, Solvents & Surfactants",True,48,9,69.2,29.4,,
+Bromoxynil,LCMS,Pesticides & Herbicides,True,48,12,92.3,29.4,0.0005,0.0011
+Simazine,GCMS,Pesticides & Herbicides,True,47,9,3.2,1.2,0.008,0.014
+Dimethenamid (SAN 582H),LCMS,Pesticides & Herbicides,True,47,7,53.8,28.8,0.0009,0.0048
+Modafinile,LCMS,Pharmaceuticals & Veterinary,True,46,9,69.2,28.2,0.04,0.23
+Cotinine,GCMS,Pharmaceuticals & Veterinary,True,45,24,8.5,1.1,0.425,1.1306
+Fipronil sulfide,LCMS,Pesticides & Herbicides,True,44,9,69.2,27.0,0.0005,0.0052
+Oxadixyl,GCMS,Pesticides & Herbicides,True,44,5,1.8,1.1,0.0235,0.0437
+"4,7-Methano-5H-inden-5-one,3,3a,4,6,7,7a-hexahydro-",GCMS,"Industrial, Solvents & Surfactants",False,44,18,6.4,1.1,0.03,0.162
+Silthiofam,GCMS,Pesticides & Herbicides,True,43,25,8.9,1.1,0.012,0.0338
+Pyrazine,GCMS,Other / Unclassified,True,43,16,5.7,1.1,0.047,0.1066
+Codeine,GCMS,Other / Unclassified,True,42,17,6.0,1.1,0.016,0.0492
+Benzoylecgonine,LCMS,Pharmaceuticals & Veterinary,True,42,10,76.9,25.8,0.0047,0.0096
+Chloridazon-desphenyl,LCMS,Pesticides & Herbicides,True,42,7,53.8,25.8,0.058,0.18
+Clarithromycin,LCMS,Pharmaceuticals & Veterinary,True,42,8,61.5,25.8,0.0029,0.198
+"2,4,6-Trichlorophenol",GCMS,Pesticides & Herbicides,True,41,29,10.3,1.0,0.006,0.019
+"2,3,5-Trichlorophenol",GCMS,"Industrial, Solvents & Surfactants",True,40,27,9.6,1.0,0.004,0.0115
+Styrene,GCMS,"Industrial, Solvents & Surfactants",True,40,32,11.4,1.0,0.041,0.075
+Diphenyl ether,GCMS,Other / Unclassified,True,39,26,9.3,1.0,0.002,0.0042
+Metazachlor,LCMS,Pesticides & Herbicides,True,39,5,38.5,23.9,0.0041,0.01
+Triclopyr,LCMS,Pesticides & Herbicides,True,39,9,69.2,23.9,0.028,0.104
+Metribuzin,GCMS,Pesticides & Herbicides,True,37,28,10.0,0.9,0.012,0.2052
+"10,11-Dihydroxycarbazepine or 10,11-Dihydroxycarbamazepine",LCMS,Pharmaceuticals & Veterinary,True,37,6,46.2,22.7,0.16,1.84
+"1,4-Benzenedicarboxylic acid,bis(2-ethylhexyl)ester",GCMS,Flame Retardants & Plasticisers,False,37,30,10.7,0.9,0.1,0.3
+Alizapride,LCMS,Pharmaceuticals & Veterinary,True,36,8,61.5,22.1,0.0009,0.0023
+Sulfamethoxazole,LCMS,Pharmaceuticals & Veterinary,True,36,9,69.2,22.1,0.0125,0.037
+Flutriafol,GCMS,Pesticides & Herbicides,True,36,13,4.6,0.9,0.0365,0.119
+Imidacloprid,LCMS,Pesticides & Herbicides,True,36,5,38.5,22.1,0.011,0.2
+Tonalide (Fixolide),LCMS,"Sewage, Lifestyle & Personal Care",True,36,13,100.0,22.1,0.0063,0.0735
+Fluopicolid,LCMS,Pesticides & Herbicides,True,34,5,38.5,20.9,0.0018,0.0041
+Clopyralid,GCMS,Pesticides & Herbicides,True,34,23,8.2,0.9,0.592,1.64
+"1,3-Diphenylguanidine",LCMS,Other / Unclassified,True,33,11,84.6,20.2,0.0045,0.042
+"2,4,6-Tribromoanisole",GCMS,Pesticides & Herbicides,True,33,19,6.8,0.8,0.002,0.0066
+Oxcarbazepine,LCMS,Pharmaceuticals & Veterinary,True,33,5,38.5,20.2,0.0045,0.126
+Pyridine,GCMS,Other / Unclassified,True,32,27,9.6,0.8,0.01,0.0641
+"4H-Inden-4-one, 1,2,3,5,6,7-hexahydro-1,1,2,3,3-pentamethyl-",GCMS,"Industrial, Solvents & Surfactants",False,32,13,4.6,0.8,0.025,0.099
+Tributyl acetylcitrate,GCMS,Flame Retardants & Plasticisers,True,31,22,7.8,0.8,1.9,6.3
+Propylparaben,GCMS,"Sewage, Lifestyle & Personal Care",True,31,13,4.6,0.8,0.025,0.12
+"1,3,5-Trially-1,3,5-triazine-2,4,6 (1H,3H,5H)-trione",GCMS,Other / Unclassified,True,31,17,6.0,0.8,0.016,0.051
+Cetirizine,LCMS,Pharmaceuticals & Veterinary,True,31,7,53.8,19.0,0.56,7.8
+Neophytadiene,GCMS,Other (Non-target match),False,31,26,9.3,0.8,0.02,0.08
+"1,2,4-Trimethylbenzene",GCMS,"Industrial, Solvents & Surfactants",True,30,24,8.5,0.8,0.04,0.1122
+Citalopram,LCMS,Pharmaceuticals & Veterinary,True,30,5,38.5,18.4,0.0029,0.13
+Dimethyl sulfone,GCMS,"Industrial, Solvents & Surfactants",False,29,17,6.0,0.7,0.02,0.054
+Morphine,LCMS,Pharmaceuticals & Veterinary,True,29,7,53.8,17.8,0.002,0.0928
+Chlortoluron (Chlorotoluron),LCMS,Pesticides & Herbicides,True,29,7,53.8,17.8,0.0008,0.007
+2-Nitrophenol,GCMS,Pesticides & Herbicides,True,28,23,8.2,0.7,0.01,0.0158
+Nicosulfuron,LCMS,Pesticides & Herbicides,True,28,6,46.2,17.2,0.0053,0.0262
+Amisulpride,LCMS,Pharmaceuticals & Veterinary,True,28,5,38.5,17.2,0.0033,0.0851
+Fluopicolid,GCMS,Pesticides & Herbicides,True,27,14,5.0,0.7,0.033,0.1876
+Flecainide,LCMS,Pharmaceuticals & Veterinary,True,27,5,38.5,16.6,0.0054,0.0908
+"2H-Indol-2-one, 1,3-dihydro",GCMS,Other / Unclassified,True,27,21,7.5,0.7,0.03,1.7322
+Benzenesulfonamide,GCMS,Other / Unclassified,True,26,16,5.7,0.7,0.326,0.5775
+Losartan,LCMS,Pharmaceuticals & Veterinary,True,25,3,23.1,15.3,0.024,0.176
+Dimethyl adipate,GCMS,"Industrial, Solvents & Surfactants",True,25,19,6.8,0.6,0.164,0.619
+o-Phenylphenol,GCMS,Other / Unclassified,True,25,18,6.4,0.6,0.031,0.2474
+Furosemide,LCMS,Pharmaceuticals & Veterinary,True,25,4,30.8,15.3,0.056,0.66
+"1,3,5-Trimethylbenzene",GCMS,"Industrial, Solvents & Surfactants",True,25,22,7.8,0.6,0.03,0.1508
+4-Chlorophenoxyacetic acid / CPA / 4-CPA,LCMS,Pesticides & Herbicides,True,24,7,53.8,14.7,0.0082,0.0617
+n-Hexadecanoic acid,GCMS,Other (Non-target match),False,24,20,7.1,0.6,0.02,0.097
+Trimethoprim,LCMS,Pharmaceuticals & Veterinary,True,23,6,46.2,14.1,0.008,0.156
+Sulfadiazine (Silvadene),LCMS,Pharmaceuticals & Veterinary,True,23,8,61.5,14.1,0.0033,0.0226
+OMPA / Schradan,LCMS,Pesticides & Herbicides,True,23,2,15.4,14.1,0.096,0.226
+Perfluoro Nonanoic Acid,LCMS,"Industrial, Solvents & Surfactants",True,23,9,69.2,14.1,,
+Tetrachloroethylene,GCMS,"Industrial, Solvents & Surfactants",True,23,10,3.6,0.6,0.207,0.6678
+Metolachlor,GCMS,Pesticides & Herbicides,True,23,10,3.6,0.6,0.009,0.073
+Thiabendazole,LCMS,Pesticides & Herbicides,True,22,8,61.5,13.5,0.0004,0.0035
+Warfarin,LCMS,Pesticides & Herbicides,True,22,5,38.5,13.5,0.0007,0.0017
+Bis(3-chloro-1-propyl)(1-chloro-2-propyl)phosphate,GCMS,Flame Retardants & Plasticisers,False,21,20,7.1,0.5,0.04,0.27
+Diphenylamine,GCMS,Pesticides & Herbicides,True,21,15,5.3,0.5,0.009,0.036
+Flutolanil,GCMS,Pesticides & Herbicides,True,21,10,3.6,0.5,0.014,0.03
+Biphenyl,GCMS,Pesticides & Herbicides,True,21,18,6.4,0.5,0.001,0.002
+2-Chlorotoluene,GCMS,"Industrial, Solvents & Surfactants",True,20,11,3.9,0.5,0.005,0.0227
+Propranolol,LCMS,Pharmaceuticals & Veterinary,True,20,5,38.5,12.3,0.0545,0.121
+Decahydronaphthalene (trans),GCMS,"Industrial, Solvents & Surfactants",True,20,18,6.4,0.5,0.005,0.0217
+"1,1,2,2-Tetrachloroethane",GCMS,"Industrial, Solvents & Surfactants",True,20,9,3.2,0.5,0.0725,0.1472
+"4,4'-Methylenebis (phenyl isocyanate)",GCMS,Other / Unclassified,True,20,18,6.4,0.5,0.1035,0.3483
+Nitrobenzene,GCMS,"Industrial, Solvents & Surfactants",True,19,10,3.6,0.5,0.01,0.0274
+Irbesartan,LCMS,Pharmaceuticals & Veterinary,True,19,4,30.8,11.7,0.0045,0.0384
+Climbazole,LCMS,Pesticides & Herbicides,True,19,5,38.5,11.7,0.0008,0.0112
+Celiprolol,LCMS,Pharmaceuticals & Veterinary,True,19,4,30.8,11.7,0.0015,0.023
+Dimetridazole,GCMS,Other / Unclassified,True,18,11,3.9,0.5,0.0945,0.1574
+Cimetidine,LCMS,Other / Unclassified,True,18,5,38.5,11.0,0.037,0.216
+Carbetamide,GCMS,Pesticides & Herbicides,True,18,11,3.9,0.5,0.025,0.196
+"Ethanone,1,1(1,3-phenylene)bis-",GCMS,"Industrial, Solvents & Surfactants",False,18,14,5.0,0.5,0.02,0.124
+Chlorobenzene,GCMS,"Industrial, Solvents & Surfactants",True,17,12,4.3,0.4,0.004,0.0456
+Cresyl diphenyl phosphate,GCMS,Flame Retardants & Plasticisers,True,17,14,5.0,0.4,0.009,0.0124
+Clomazone,LCMS,Pesticides & Herbicides,True,17,4,30.8,10.4,0.0015,0.0047
+Silthiofam,LCMS,Pesticides & Herbicides,True,17,8,61.5,10.4,0.002,0.0064
+Triisopropyl phosphate,GCMS,Flame Retardants & Plasticisers,False,17,7,2.5,0.4,0.1,1.76
+Bezafibrate,LCMS,Other / Unclassified,True,17,3,23.1,10.4,0.01,0.0578
+Di-n-butyl phthalate,GCMS,Flame Retardants & Plasticisers,True,17,16,5.7,0.4,1.7,8.0
+o-Toluidine,GCMS,"Industrial, Solvents & Surfactants",True,16,7,2.5,0.4,0.0115,0.0355
+Butylated hydroxytoluene,GCMS,"Industrial, Solvents & Surfactants",True,16,11,3.9,0.4,0.021,0.0495
+Cocaine,GCMS,Pharmaceuticals & Veterinary,True,16,12,4.3,0.4,0.155,0.774
+Metobromuron,GCMS,Pesticides & Herbicides,True,16,13,4.6,0.4,0.0105,1.4575
+Totarol,GCMS,Other / Unclassified,True,16,10,3.6,0.4,0.1045,1.968
+4-Phenoxybutyric acid,LCMS,"Industrial, Solvents & Surfactants",True,16,6,46.2,9.8,0.042,0.088
+Isoproturon,LCMS,Pesticides & Herbicides,True,16,2,15.4,9.8,0.0059,0.0103
+Telmisartan,LCMS,Other / Unclassified,True,16,5,38.5,9.8,0.0016,0.0091
+MCPA (MCP),LCMS,Pesticides & Herbicides,True,16,7,53.8,9.8,0.0805,0.385
+Triethyl phosphate,GCMS,Flame Retardants & Plasticisers,False,15,11,3.9,0.4,0.03,0.088
+o-Cresol (2-methylphenol),GCMS,Other / Unclassified,True,15,13,4.6,0.4,0.016,0.0364
+"2,6-Dichlorophenol",GCMS,Other / Unclassified,True,15,12,4.3,0.4,0.006,0.0092
+Picaridin (Bayrepel),LCMS,"Sewage, Lifestyle & Personal Care",True,15,6,46.2,9.2,0.014,0.1064
+Flufenacet ESA,LCMS,Pesticides & Herbicides,True,15,6,46.2,9.2,0.14,1.64
+Fluorene,GCMS,PAHs,True,15,11,3.9,0.4,0.012,0.0166
+Atrazine-desisopropyl (Deisopropylatrazine),LCMS,Pesticides & Herbicides,True,15,3,23.1,9.2,0.0008,0.0013
+4-Chloro-2-methylphenol,GCMS,Pesticides & Herbicides,True,14,10,3.6,0.4,0.015,0.0357
+Benzonitrile,GCMS,"Industrial, Solvents & Surfactants",True,14,12,4.3,0.4,0.001,0.0038
+Fluconazole(I) (Diflucan),LCMS,Pesticides & Herbicides,True,14,4,30.8,8.6,0.0325,0.0817
+Ibuprofen,GCMS,Pharmaceuticals & Veterinary,True,14,9,3.2,0.4,0.011,0.0382
+Metobromuron,LCMS,Pesticides & Herbicides,True,14,4,30.8,8.6,0.0003,0.0252
+Topiramate,LCMS,Pharmaceuticals & Veterinary,True,14,4,30.8,8.6,0.06,0.089
+1-Ethyl-2-pyrrolidone,GCMS,"Industrial, Solvents & Surfactants",True,13,8,2.8,0.3,0.221,0.694
+"2,4-Dichlorophenol",GCMS,Other / Unclassified,True,13,11,3.9,0.3,0.016,0.0228
+"2,2,4-Triethyl-1.3-pentanediol diisobutyrate",GCMS,Other (Non-target match),False,13,10,3.6,0.3,0.18,0.788
+Levamisole,LCMS,Pharmaceuticals & Veterinary,True,13,3,23.1,8.0,0.048,0.156
+Pyraclostrobin,LCMS,Pesticides & Herbicides,True,13,4,30.8,8.0,0.0008,0.0062
+Bixafen,GCMS,Pesticides & Herbicides,True,13,11,3.9,0.3,0.089,0.1506
+Pyrimethanil,GCMS,Pesticides & Herbicides,True,13,9,3.2,0.3,0.014,0.0798
+Bisoprolol,LCMS,Pharmaceuticals & Veterinary,True,13,6,46.2,8.0,0.0019,0.0504
+Naphthalic anhydride,GCMS,Pesticides & Herbicides,True,13,11,3.9,0.3,0.005,0.0142
+Primidone,GCMS,Pharmaceuticals & Veterinary,True,13,5,1.8,0.3,0.223,0.3162
+Pentobarbital,LCMS,Pharmaceuticals & Veterinary,True,13,2,15.4,8.0,0.22,0.646
+Diethyl phthalate,GCMS,Flame Retardants & Plasticisers,True,13,12,4.3,0.3,1.5,2.34
+Pendimethalin (Penoxalin),LCMS,Pesticides & Herbicides,True,13,4,30.8,8.0,0.0036,0.0107
+2-Methylnaphthalene,GCMS,"Industrial, Solvents & Surfactants",True,12,10,3.6,0.3,0.018,0.0358
+Tetramethyl succinimide,GCMS,Other (Non-target match),False,12,3,1.1,0.3,0.055,0.109
+Propiconazole,GCMS,Pesticides & Herbicides,True,12,8,2.8,0.3,0.115,0.7207
+Atrazine-desethyl (Desethylatrazine),LCMS,Pesticides & Herbicides,True,12,1,7.7,7.4,0.004,0.0052
+Sulfapyridine,LCMS,Pharmaceuticals & Veterinary,True,12,5,38.5,7.4,0.0245,0.731
+Ethirimol,LCMS,Pesticides & Herbicides,True,12,1,7.7,7.4,0.0063,0.0119
+Dextrorphan (Levorphanol - d form),LCMS,Pharmaceuticals & Veterinary,True,12,2,15.4,7.4,0.0051,0.0188
+Benzothiazole,GCMS,"Industrial, Solvents & Surfactants",False,12,9,3.2,0.3,0.035,0.068
+Oxazepam,LCMS,Pharmaceuticals & Veterinary,True,12,5,38.5,7.4,0.0048,0.0145
+Bromuconazole (I),LCMS,Pesticides & Herbicides,True,12,4,30.8,7.4,0.0004,0.0008
+2-picoline,GCMS,Other / Unclassified,True,12,11,3.9,0.3,0.016,0.042
+4-Chloro-3-methylphenol,GCMS,Other / Unclassified,True,12,8,2.8,0.3,0.036,0.2125
+Propofol,GCMS,Other / Unclassified,True,12,10,3.6,0.3,0.0095,0.0196
+Heptafluorobutyric acid (HFBA),LCMS,Other / Unclassified,True,12,7,53.8,7.4,0.0075,0.0208
+Hydrocodone,LCMS,Pharmaceuticals & Veterinary,True,12,4,30.8,7.4,0.1045,0.16
+Tricresyl phosphate,GCMS,Flame Retardants & Plasticisers,True,11,11,3.9,0.3,0.008,0.012
+"Cyclopentaneacetic acid,3-oxo-2-pentyl-,methyl ester",GCMS,Other (Non-target match),False,11,9,3.2,0.3,0.04,0.18
+Bromoacetonitrile,GCMS,Pharmaceuticals & Veterinary,True,11,7,2.5,0.3,0.013,0.024
+Diazinon (Dimpylate),LCMS,Pesticides & Herbicides,True,11,6,46.2,6.7,0.0019,0.0033
+Cyproconazole,LCMS,Pesticides & Herbicides,True,11,4,30.8,6.7,0.0063,0.012
+Metazachlor ESA,LCMS,Pesticides & Herbicides,True,11,5,38.5,6.7,0.43,0.7
+Acetazolamide,LCMS,Pesticides & Herbicides,True,11,3,23.1,6.7,0.06,0.13
+Florfenicol,LCMS,Pharmaceuticals & Veterinary,True,11,2,15.4,6.7,0.014,0.13
+Pirimicarb,GCMS,Pesticides & Herbicides,True,11,8,2.8,0.3,0.046,0.225
+Carbetamide,LCMS,Pesticides & Herbicides,True,11,5,38.5,6.7,0.0069,0.041
+Diphenhydramine,LCMS,Pharmaceuticals & Veterinary,True,11,2,15.4,6.7,0.038,0.054
+"2,4,6-Trichloroanisole",GCMS,Pesticides & Herbicides,True,11,9,3.2,0.3,0.002,0.003
+"2-ethyl-4-methyl-1,3-dioxolane",GCMS,"Industrial, Solvents & Surfactants",True,10,4,1.4,0.3,0.0355,0.0713
+Azoxystrobin,GCMS,Pesticides & Herbicides,True,10,5,1.8,0.3,0.075,1.34
+Azithromycin,LCMS,Pharmaceuticals & Veterinary,True,10,1,7.7,6.1,0.0515,0.0937
+o-Terphenyl,GCMS,"Industrial, Solvents & Surfactants",True,10,5,1.8,0.3,0.0015,0.0022
+Sulfanilamide,LCMS,Pharmaceuticals & Veterinary,True,10,3,23.1,6.1,0.0185,0.0515
+Propham,GCMS,Pesticides & Herbicides,True,10,1,0.4,0.3,0.0125,0.0372
+Amidosulfuron,LCMS,Pesticides & Herbicides,True,10,5,38.5,6.1,0.0032,0.0079
+Norcodeine,LCMS,Pharmaceuticals & Veterinary,True,10,4,30.8,6.1,0.0038,0.0223
+Linalool,GCMS,"Sewage, Lifestyle & Personal Care",True,10,8,2.8,0.3,0.0495,0.0815
+Mesosulfuron methyl (breakdown product),GCMS,Pesticides & Herbicides,True,10,8,2.8,0.3,0.0095,0.036
+"Pentanedioc acid,dimethyl ester",GCMS,Other (Non-target match),False,10,10,3.6,0.3,0.035,0.4
+"1,2-Dimethoxyethane",GCMS,"Industrial, Solvents & Surfactants",True,9,5,1.8,0.2,0.06,0.7776
+Flutriafol,LCMS,Pesticides & Herbicides,True,9,3,23.1,5.5,0.007,0.0212
+Benzyl Benzoate,GCMS,"Sewage, Lifestyle & Personal Care",True,9,9,3.2,0.2,0.004,0.0094
+Benzyl alcohol,GCMS,"Sewage, Lifestyle & Personal Care",True,9,9,3.2,0.2,0.01,0.113
+bis(2-chloroisopropyl) ether,GCMS,"Industrial, Solvents & Surfactants",True,9,2,0.7,0.2,0.108,0.5252
+d-Limonene ,GCMS,"Sewage, Lifestyle & Personal Care",True,9,9,3.2,0.2,0.045,0.1606
+UV-326,GCMS,Other / Unclassified,True,9,8,2.8,0.2,0.005,0.007
+Eugenol,GCMS,"Sewage, Lifestyle & Personal Care",True,9,8,2.8,0.2,0.033,0.0728
+p-Benzoquinone,GCMS,"Industrial, Solvents & Surfactants",True,9,6,2.1,0.2,0.053,0.232
+Ethofumesate,LCMS,Pesticides & Herbicides,True,9,2,15.4,5.5,0.014,0.0484
+Sertraline,LCMS,Pharmaceuticals & Veterinary,True,9,1,7.7,5.5,0.014,0.0162
+Monuron,LCMS,Pesticides & Herbicides,True,9,1,7.7,5.5,0.0032,0.0051
+Difenconazole,LCMS,Pesticides & Herbicides,True,9,2,15.4,5.5,0.0008,0.002
+Lenacil,GCMS,Pesticides & Herbicides,True,9,5,1.8,0.2,0.058,0.4364
+Simazine,LCMS,Pesticides & Herbicides,True,9,4,30.8,5.5,0.0008,0.0027
+Epoxiconazole (BAS 480F),GCMS,Pesticides & Herbicides,True,8,7,2.5,0.2,0.029,0.0402
+1-(2-methoxypropoxy)2-propanol,GCMS,Other (Non-target match),False,8,8,2.8,0.2,0.075,0.699
+n-propylbenzene,GCMS,"Industrial, Solvents & Surfactants",True,8,8,2.8,0.2,0.027,0.0724
+Acridine (Carbamazepine-M),LCMS,Pharmaceuticals & Veterinary,True,8,3,23.1,4.9,0.012,0.024
+Aclonifen,GCMS,Pesticides & Herbicides,True,8,8,2.8,0.2,0.052,0.0948
+Metribuzin-desamino,LCMS,Pesticides & Herbicides,True,8,4,30.8,4.9,0.0007,0.0029
+Butyl benzyl phthalate (BBzP),GCMS,Flame Retardants & Plasticisers,True,8,8,2.8,0.2,0.0655,0.1881
+Dicyclohexyl phthalate,GCMS,Flame Retardants & Plasticisers,True,8,4,1.4,0.2,0.121,0.1603
+"Cyclohexanone, 4-(1,1-dimethylethyl)",GCMS,Other (Non-target match),False,8,4,1.4,0.2,0.05,0.153
+Cycluron,LCMS,Pesticides & Herbicides,True,8,6,46.2,4.9,0.0007,0.0009
+Chlorothiazide,LCMS,Pharmaceuticals & Veterinary,True,8,3,23.1,4.9,0.0012,0.0016
+Amitriptyline,LCMS,Pharmaceuticals & Veterinary,True,8,1,7.7,4.9,0.028,0.0431
+Cyprodinil,GCMS,Pesticides & Herbicides,True,8,6,2.1,0.2,0.0115,0.0349
+Quinmerac (breakdown product),GCMS,Pesticides & Herbicides,True,8,7,2.5,0.2,0.0755,0.3635
+Imazalil (Enilconazole),LCMS,Pesticides & Herbicides,True,8,5,38.5,4.9,0.0002,0.0004
+"2-Propanol, 1-(2-methoxy-1-methylethoxy)-",GCMS,Other (Non-target match),False,8,8,2.8,0.2,0.075,0.351
+Fluroxypyr,LCMS,Pesticides & Herbicides,True,8,3,23.1,4.9,0.0805,2.02
+4-Methyl-benzylidene camphor,GCMS,"Sewage, Lifestyle & Personal Care",True,7,6,2.1,0.2,0.017,0.057
+Salbutamol (Albuterol),LCMS,Pesticides & Herbicides,True,7,1,7.7,4.3,0.02,0.0246
+Fluquinconazole,LCMS,Pesticides & Herbicides,True,7,3,23.1,4.3,0.0011,0.0018
+Pyroxsulam,LCMS,Pesticides & Herbicides,True,7,4,30.8,4.3,0.0003,0.0038
+Benzenepropanoic acid,GCMS,Other / Unclassified,True,7,7,2.5,0.2,0.145,51.3398
+Dimethoate,LCMS,Pesticides & Herbicides,True,7,2,15.4,4.3,0.0005,0.0011
+Pentobarbital,GCMS,Pharmaceuticals & Veterinary,True,7,7,2.5,0.2,0.017,0.1596
+"2,4-Dimethylphenol",GCMS,Other / Unclassified,True,7,7,2.5,0.2,0.017,0.0236
+Metribuzin,LCMS,Pesticides & Herbicides,True,7,4,30.8,4.3,0.003,0.0263
+"1,2-Dichlorobenzene",GCMS,"Industrial, Solvents & Surfactants",True,7,2,0.7,0.2,0.082,0.2942
+Methylparaben,GCMS,Other / Unclassified,True,7,6,2.1,0.2,0.021,0.0554
+Methadone,LCMS,Pharmaceuticals & Veterinary,True,7,2,15.4,4.3,0.0065,0.0077
+Oxycodone,LCMS,Pharmaceuticals & Veterinary,True,7,4,30.8,4.3,0.003,0.0122
+Dicyclopentadiene (DCPD),GCMS,Other / Unclassified,True,7,2,0.7,0.2,0.024,0.0506
+Butyl Citrate,GCMS,Other (Non-target match),False,7,6,2.1,0.2,0.17,0.378
+Terpinyl acetate,GCMS,Other / Unclassified,True,6,5,1.8,0.2,0.018,0.025
+Dihydromorphine,LCMS,Pharmaceuticals & Veterinary,True,6,1,7.7,3.7,0.0185,0.044
+Iprodione (Glycophen),LCMS,Pesticides & Herbicides,True,6,4,30.8,3.7,0.16,0.945
+Dibenzofuran,GCMS,Pesticides & Herbicides,True,6,4,1.4,0.2,0.0115,0.0145
+Napropamide,GCMS,Pesticides & Herbicides,True,6,4,1.4,0.2,0.0315,0.568
+Myclobutanil (systhane),GCMS,Pesticides & Herbicides,True,6,1,0.4,0.2,0.0345,0.202
+Monolinuron,LCMS,Pesticides & Herbicides,True,6,2,15.4,3.7,0.0011,0.0019
+Caryophyllene,GCMS,Other / Unclassified,True,6,6,2.1,0.2,0.091,0.7685
+"2-Propenenitrile, 3,3-diphenyl",GCMS,Other (Non-target match),False,6,5,1.8,0.2,0.04,0.23
+"7-Octen-2-ol,2,6-dimethyl-",GCMS,Other (Non-target match),False,6,5,1.8,0.2,0.04,0.055
+Flurtamone,LCMS,Pesticides & Herbicides,True,6,2,15.4,3.7,0.0005,0.0016
+Isopropylbenzene,GCMS,"Industrial, Solvents & Surfactants",True,6,6,2.1,0.2,0.013,0.0255
+Propamocarb,LCMS,Pesticides & Herbicides,True,6,3,23.1,3.7,0.0008,0.0022
+"3,5-Dimethylphenol",GCMS,Other / Unclassified,True,6,5,1.8,0.2,0.0275,0.0495
+Perfluoro Decanoic Acid,LCMS,"Industrial, Solvents & Surfactants",True,6,3,23.1,3.7,,
+Spiroxamine,LCMS,Pesticides & Herbicides,True,5,4,30.8,3.1,0.001,0.0026
+Diphenamid,GCMS,Pesticides & Herbicides,True,5,1,0.4,0.1,0.023,0.0398
+Perfluoro Dodecanoic Acid,LCMS,"Industrial, Solvents & Surfactants",True,5,5,38.5,3.1,,
+Mefentrifluconazole,LCMS,Pesticides & Herbicides,True,5,3,23.1,3.1,0.0021,0.006
+Ketamine,LCMS,Pharmaceuticals & Veterinary,True,5,2,15.4,3.1,0.0056,0.628
+Atrazine,LCMS,Pesticides & Herbicides,True,5,3,23.1,3.1,0.0015,0.0079
+Phenoxyacetic acid,LCMS,Pesticides & Herbicides,True,5,3,23.1,3.1,0.22,1.136
+Benzyl Salicylate,GCMS,"Sewage, Lifestyle & Personal Care",True,5,5,1.8,0.1,0.032,0.0432
+"Phenol,3-(trifluoromethyl)-",GCMS,Other (Non-target match),False,5,1,0.4,0.1,0.06,0.164
+Phenoxyacetic acid,GCMS,Pesticides & Herbicides,True,5,4,1.4,0.1,22.0,60.6
+Metrafenone,LCMS,Pesticides & Herbicides,True,5,3,23.1,3.1,0.0002,0.0003
+"1-Dodecanamine,N,N-dimethyl-",GCMS,Other (Non-target match),False,5,5,1.8,0.1,0.08,2.14
+2-Phenoxypropionic acid,LCMS,"Industrial, Solvents & Surfactants",True,5,5,38.5,3.1,0.033,0.1412
+Clethodim,LCMS,Pesticides & Herbicides,True,5,3,23.1,3.1,0.0074,0.0106
+Valsartan,LCMS,Other / Unclassified,True,5,3,23.1,3.1,0.076,0.154
+Oxadiazon,GCMS,Pesticides & Herbicides,True,5,1,0.4,0.1,0.011,0.0244
+Cyproconazole,GCMS,Pesticides & Herbicides,True,5,5,1.8,0.1,0.015,0.0208
+Lorazepam,LCMS,Pharmaceuticals & Veterinary,True,5,1,7.7,3.1,0.0045,0.0048
+Griseofulvin,GCMS,Pesticides & Herbicides,True,5,5,1.8,0.1,0.009,0.018
+Flunixin,LCMS,Pharmaceuticals & Veterinary,True,5,1,7.7,3.1,0.0015,0.0031
+Piperonyl butoxide,GCMS,Pesticides & Herbicides,True,5,5,1.8,0.1,0.034,0.0512
+Sulfamethazine,LCMS,Other / Unclassified,True,5,2,15.4,3.1,0.0048,0.0092
+Isopyrazam,LCMS,Pesticides & Herbicides,True,5,2,15.4,3.1,0.0032,0.0043
+"Benzenemethanamine,N,N-dimethyl-",GCMS,Other (Non-target match),False,5,5,1.8,0.1,0.02,0.054
+Benzimidazole,LCMS,Pesticides & Herbicides,True,4,2,15.4,2.5,0.0185,0.0262
+Diltiazem,LCMS,Pharmaceuticals & Veterinary,True,4,1,7.7,2.5,0.0275,0.0308
+"Hexanoic acid,3,5,5-trimethyl-",GCMS,Other (Non-target match),False,4,3,1.1,0.1,0.07,0.091
+Benzeneacetic acid,GCMS,Other (Non-target match),False,4,4,1.4,0.1,1.75,8.33
+Praziquantel,LCMS,Pesticides & Herbicides,True,4,1,7.7,2.5,0.0135,0.0178
+Gliclazide,LCMS,Other / Unclassified,True,4,2,15.4,2.5,0.028,0.0616
+Hexyl salicyclate,GCMS,"Sewage, Lifestyle & Personal Care",True,4,4,1.4,0.1,0.0055,0.0165
+Hexyl Cinnamaldehyde,GCMS,"Sewage, Lifestyle & Personal Care",True,4,4,1.4,0.1,0.013,0.0167
+Sulfasalazine,LCMS,Pharmaceuticals & Veterinary,True,4,2,15.4,2.5,0.31,0.418
+Fosthiazate,GCMS,Pesticides & Herbicides,True,4,2,0.7,0.1,1.2095,4.13
+"1,4-Dichlorobenzene",GCMS,"Industrial, Solvents & Surfactants",True,4,2,0.7,0.1,0.023,0.1007
+Erythromycin,LCMS,Pharmaceuticals & Veterinary,True,4,2,15.4,2.5,0.0655,0.131
+2-Ethylhexldiphenyl phosphate,LCMS,Flame Retardants & Plasticisers,True,4,4,30.8,2.5,0.013,0.0815
+UV-328,GCMS,"Sewage, Lifestyle & Personal Care",True,4,4,1.4,0.1,0.044,0.0655
+Triphenyl phosphate (TPPA),LCMS,Flame Retardants & Plasticisers,True,4,4,30.8,2.5,0.0495,0.1419
+Thifensulfuron-methyl,LCMS,Pesticides & Herbicides,True,4,4,30.8,2.5,0.0052,0.0271
+Furfural,GCMS,Pesticides & Herbicides,True,4,4,1.4,0.1,0.003,0.108
+"Fenuron (N,N-Dimethyl-N-phenylurea)",LCMS,Pesticides & Herbicides,True,4,2,15.4,2.5,0.0018,0.0072
+Dodecyl acrylate,GCMS,Other (Non-target match),False,4,4,1.4,0.1,0.275,0.638
+Ketoprofen,LCMS,Pharmaceuticals & Veterinary,True,4,3,23.1,2.5,0.004,0.0104
+"Benzenepropanoic acid, 3,5-bis(1,1-dimethylethyl)-4-hydroxy-, methyl e",GCMS,Other (Non-target match),False,4,4,1.4,0.1,0.01,0.213
+Paraldehyde,GCMS,"Industrial, Solvents & Surfactants",True,4,3,1.1,0.1,0.0455,0.0981
+Normorphine,LCMS,Pharmaceuticals & Veterinary,True,4,1,7.7,2.5,0.078,0.107
+Pentachlorobenzene,GCMS,Pesticides & Herbicides,True,4,4,1.4,0.1,0.001,0.001
+Dichlorvos,GCMS,Pesticides & Herbicides,True,4,1,0.4,0.1,0.1115,0.3009
+Phenol,GCMS,Other / Unclassified,True,4,4,1.4,0.1,3.6,5.49
+Rifaximin,LCMS,Pharmaceuticals & Veterinary,True,4,1,7.7,2.5,0.0365,0.0775
+p-Isopropyltoluene,GCMS,"Industrial, Solvents & Surfactants",True,3,3,1.1,0.1,0.028,0.2208
+"1,1,1,2-Tetrachloroethane",GCMS,"Industrial, Solvents & Surfactants",True,3,1,0.4,0.1,0.004,0.0048
+Sulfolane,GCMS,"Industrial, Solvents & Surfactants",True,3,2,0.7,0.1,0.06,0.0808
+4-Nitrophenol,GCMS,Pesticides & Herbicides,True,3,3,1.1,0.1,0.037,0.0618
+"1,3-Dichlorobenzene",GCMS,"Industrial, Solvents & Surfactants",True,3,2,0.7,0.1,0.023,0.0278
+Endothal,LCMS,Pesticides & Herbicides,True,3,2,15.4,1.8,3.0,3.0
+Dimoxystrobin,GCMS,Pesticides & Herbicides,True,3,2,0.7,0.1,0.045,0.0466
+Sulfur (S6),GCMS,Other (Non-target match),False,3,3,1.1,0.1,0.13,2.506
+Hexametapol,GCMS,"Industrial, Solvents & Surfactants",True,3,1,0.4,0.1,0.292,0.3576
+Sulfathiazole,LCMS,Pesticides & Herbicides,True,3,2,15.4,1.8,0.0018,0.0024
+Flusilazol,LCMS,Pesticides & Herbicides,True,3,1,7.7,1.8,0.0006,0.001
+Flonicamid,GCMS,Pesticides & Herbicides,True,3,2,0.7,0.1,11.0,21.4
+"Ethanone, 1-(2,3-dihydro-1H-inden-5-yl)-",GCMS,"Industrial, Solvents & Surfactants",False,3,3,1.1,0.1,0.02,0.028
+Ethylparaben,GCMS,Other / Unclassified,True,3,3,1.1,0.1,0.017,0.0754
+Simvastatin,LCMS,Other / Unclassified,True,3,3,23.1,1.8,0.0059,0.0084
+Prochloraz,LCMS,Pesticides & Herbicides,True,3,2,15.4,1.8,0.0002,0.0002
+Dimethomorph,GCMS,Pesticides & Herbicides,True,3,2,0.7,0.1,0.065,1.213
+Bentazone methyl derivative,GCMS,Pesticides & Herbicides,True,3,2,0.7,0.1,0.024,0.024
+"Benzene, 2-chloro-5-methoxy-1,3-dimethyl-",GCMS,Other (Non-target match),False,3,3,1.1,0.1,0.01,0.018
+"Benzenepropanenitrile, .beta.-phenyl-",GCMS,Other (Non-target match),False,3,3,1.1,0.1,0.02,0.036
+Azelaic acid,LCMS,Other / Unclassified,True,3,2,15.4,1.8,0.026,0.2612
+Lincomycin,LCMS,Pharmaceuticals & Veterinary,True,3,2,15.4,1.8,0.005,0.0054
+Metamitron,GCMS,Pesticides & Herbicides,True,3,3,1.1,0.1,0.077,0.0922
+Penthiopyrad,LCMS,Pesticides & Herbicides,True,3,1,7.7,1.8,0.0005,0.0007
+Dichlorprop,LCMS,Pesticides & Herbicides,True,3,2,15.4,1.8,0.015,0.0206
+Perfluoroheptanesulfonic acid (PFHpS),LCMS,Other / Unclassified,True,3,2,15.4,1.8,,
+Bromoxynil,GCMS,Pesticides & Herbicides,True,3,2,0.7,0.1,0.307,0.799
+Diazepam,LCMS,Other / Unclassified,True,3,2,15.4,1.8,0.0003,0.0007
+Pentachlorophenol (PCP),GCMS,Pesticides & Herbicides,True,3,1,0.4,0.1,0.024,0.0272
+Bis (4-chlorophenyl) sulfone,GCMS,Other / Unclassified,True,3,2,0.7,0.1,0.005,0.0066
+Metalaxyl,GCMS,Pesticides & Herbicides,True,3,3,1.1,0.1,0.025,0.0314
+Naproxen,LCMS,Pharmaceuticals & Veterinary,True,3,3,23.1,1.8,0.0058,0.0284
+Chlortoluron (Chlorotoluron),GCMS,Pesticides & Herbicides,True,3,3,1.1,0.1,0.229,0.249
+"Benzothiazole, 2-methyl-",GCMS,"Industrial, Solvents & Surfactants",False,3,3,1.1,0.1,0.02,0.02
+"1,1,2-Trichloroethane",GCMS,"Industrial, Solvents & Surfactants",True,3,2,0.7,0.1,0.018,0.0348
+Carboxin,LCMS,Pesticides & Herbicides,True,3,2,15.4,1.8,0.0009,0.0018
+Monensin,LCMS,Pharmaceuticals & Veterinary,True,3,2,15.4,1.8,0.15,0.238
+Methaqualone,GCMS,Other / Unclassified,True,3,2,0.7,0.1,0.004,0.0496
+Methylcyclohexane,GCMS,"Industrial, Solvents & Surfactants",True,3,3,1.1,0.1,0.018,0.0244
+Toltrazuril Sulfon,LCMS,Pharmaceuticals & Veterinary,True,3,3,23.1,1.8,0.0007,0.0013
+Thiamethoxam,LCMS,Pesticides & Herbicides,True,3,1,7.7,1.8,0.0006,0.0013
+"2,4-Dinitrophenol",GCMS,Pesticides & Herbicides,True,3,3,1.1,0.1,0.013,0.0242
+Xylenes (total),GCMS,"Industrial, Solvents & Surfactants",True,3,3,1.1,0.1,1.5,1.58
+"2,2',5,5'-tetrachlorobiphenyl",GCMS,Other / Unclassified,True,3,3,1.1,0.1,0.001,0.001
+"2(4H)-Benzofuranone,5,6,7,7a-tetrahydro-4,4,7a-trimethyl-",GCMS,Other (Non-target match),False,3,3,1.1,0.1,0.01,0.018
+Trinexapac-ethyl,LCMS,Pesticides & Herbicides,True,3,3,23.1,1.8,0.0043,0.0045
+Trinexapac,LCMS,Pesticides & Herbicides,True,3,3,23.1,1.8,0.034,0.07
+Trichlorfon (Metrifonate),LCMS,Pesticides & Herbicides,True,2,1,7.7,1.2,0.0005,0.0007
+2-Chlorophenyl isocyanate,GCMS,"Industrial, Solvents & Surfactants",True,2,2,0.7,0.1,0.8435,1.4487
+Thiacloprid,LCMS,Pesticides & Herbicides,True,2,1,7.7,1.2,0.057,0.0994
+Trietazine,GCMS,Pesticides & Herbicides,True,2,2,0.7,0.1,0.0055,0.0067
+"2,4-Dichlorobenzamide",GCMS,Pesticides & Herbicides,True,2,2,0.7,0.1,0.0365,0.0497
+Etaconazole,LCMS,Pesticides & Herbicides,True,2,1,7.7,1.2,0.002,0.0032
+"2,4,6-Tri-tert-butylphenol",GCMS,Other / Unclassified,True,2,2,0.7,0.1,0.005,0.0066
+alpha.-Damascone,GCMS,Other (Non-target match),False,2,2,0.7,0.1,0.01,0.01
+cis-Chlordane,GCMS,Pesticides & Herbicides,True,2,2,0.7,0.1,0.0125,0.0177
+Clopyralid,LCMS,Pesticides & Herbicides,True,2,2,15.4,1.2,0.44,0.648
+Cyazofamid,LCMS,Pesticides & Herbicides,True,2,2,15.4,1.2,0.0113,0.0199
+Chlorpyrifos,GCMS,Pesticides & Herbicides,True,2,2,0.7,0.1,0.0055,0.0083
+Chloridazon (PAC),LCMS,Pesticides & Herbicides,True,2,2,15.4,1.2,0.0007,0.0009
+Cyclophosphamide,LCMS,Other / Unclassified,True,2,2,15.4,1.2,0.0011,0.0011
+Monolinuron,GCMS,Pesticides & Herbicides,True,2,2,0.7,0.1,0.128,0.2256
+N-Methyl-N-benzyltetradecanamine,GCMS,Other (Non-target match),False,2,2,0.7,0.1,1.065,1.573
+Trifloxystrobin,LCMS,Pesticides & Herbicides,True,2,2,15.4,1.2,0.0006,0.0007
+Metronidazole,LCMS,Pharmaceuticals & Veterinary,True,2,2,15.4,1.2,0.0115,0.0183
+Trietazine,LCMS,Pesticides & Herbicides,True,2,1,7.7,1.2,0.0015,0.0017
+Cyclohexanecarboxylic acid,GCMS,Other (Non-target match),False,2,2,0.7,0.1,0.06,0.092
+"Cyclohexane, isothiocyanato-",GCMS,Other (Non-target match),False,2,2,0.7,0.1,0.02,0.028
+Enalaprilat,LCMS,Pharmaceuticals & Veterinary,True,2,2,15.4,1.2,0.0295,0.0451
+Drometrizole,GCMS,Other / Unclassified,True,2,2,0.7,0.1,0.0615,0.0771
+Dinoseb,GCMS,Pesticides & Herbicides,True,2,2,0.7,0.1,0.008,0.0104
+Isoproturon,GCMS,Pesticides & Herbicides,True,2,2,0.7,0.1,0.0325,0.0465
+Bromuconazole (II),LCMS,Pesticides & Herbicides,True,2,1,7.7,1.2,0.0007,0.0009
+Butanoic acid,GCMS,Other (Non-target match),False,2,2,0.7,0.1,0.39,0.59
+"Butanoic acid,3-methyl-",GCMS,Other (Non-target match),False,2,2,0.7,0.1,0.465,0.557
+Picolinafen,GCMS,Pesticides & Herbicides,True,2,1,0.4,0.1,0.433,0.5554
+Hydrochlorothiazide,LCMS,Pharmaceuticals & Veterinary,True,2,1,7.7,1.2,0.022,0.022
+4-Cyanocyclohexene,GCMS,Other (Non-target match),False,2,2,0.7,0.1,0.0085,0.0097
+sec-butylbenzene,GCMS,"Industrial, Solvents & Surfactants",True,2,2,0.7,0.1,0.0485,0.0585
+trans-Chlordane,GCMS,Pesticides & Herbicides,True,2,2,0.7,0.1,0.013,0.0186
+Flazasulfuron,LCMS,Pesticides & Herbicides,True,2,2,15.4,1.2,0.0101,0.0132
+4-Chlorotoluene,GCMS,"Industrial, Solvents & Surfactants",True,2,2,0.7,0.1,0.0025,0.0029
+trans-Nonachlor,GCMS,Pesticides & Herbicides,True,2,2,0.7,0.1,0.0205,0.0305
+"7,9-Di-tert-butyl-1-oxaspiro(4,5)deca-6,9-diene-2,8-dione",GCMS,Other (Non-target match),False,2,2,0.7,0.1,0.055,0.075
+"3,3'-Dimethylbenzidine",GCMS,"Industrial, Solvents & Surfactants",True,2,2,0.7,0.1,0.015,0.0174
+"3,3,5-Trimethyl cyclohexanone",GCMS,Other (Non-target match),False,2,2,0.7,0.1,0.045,0.057
+"2H-Benzotriazole, 2-methyl-",GCMS,Other (Non-target match),False,2,1,0.4,0.1,0.075,0.095
+Hexanoic acid,GCMS,Other (Non-target match),False,2,2,0.7,0.1,0.04,0.048
+"Benzenesulfonamide,N-ethyl-2-methyl-",GCMS,Other (Non-target match),False,2,2,0.7,0.1,0.0085,0.0097
+Aflatoxin G1,LCMS,Pharmaceuticals & Veterinary,True,2,2,15.4,1.2,5.0003,9.0001
+Prosulfuron,LCMS,Pesticides & Herbicides,True,2,2,15.4,1.2,0.0093,0.0131
+Aspirin (Acetylasalicylic acid),LCMS,Pharmaceuticals & Veterinary,True,2,2,15.4,1.2,2.0,2.0
+Prothioconazole,LCMS,Pesticides & Herbicides,True,2,2,15.4,1.2,0.1637,0.2887
+Fludioxonil,GCMS,Pesticides & Herbicides,True,2,2,0.7,0.1,0.0075,0.0087
+Fluoxetine (Prozac),LCMS,Pharmaceuticals & Veterinary,True,2,1,7.7,1.2,0.0074,0.0092
+Squalane,GCMS,Other / Unclassified,True,2,2,0.7,0.1,2.6,3.48
+Diphenyl sulfide,GCMS,Other (Non-target match),False,2,2,0.7,0.1,0.0725,0.0769
+Disulfide dimethyl,GCMS,Other (Non-target match),False,2,2,0.7,0.1,0.035,0.047
+Dodecamethylcyclohexasiloxane (D6),GCMS,"Sewage, Lifestyle & Personal Care",True,2,2,0.7,0.1,1.3,1.3
+Dodecanoic acid,GCMS,Other (Non-target match),False,2,2,0.7,0.1,0.015,0.019
+"Pentanoic acid,4-methyl-",GCMS,Other (Non-target match),False,2,2,0.7,0.1,1.075,1.895
+Pentanoic acid,GCMS,Other (Non-target match),False,2,2,0.7,0.1,0.16,0.184
+Oxolinic acid,LCMS,Pesticides & Herbicides,True,2,1,7.7,1.2,0.0063,0.0072
+Octadecanoic acid,GCMS,Other (Non-target match),False,2,2,0.7,0.1,0.055,0.091
+Meloxicam,LCMS,Pharmaceuticals & Veterinary,True,2,2,15.4,1.2,0.0017,0.0021
+Diazepam,GCMS,Other / Unclassified,True,2,2,0.7,0.1,0.0805,0.1377
+Medroxyprogesterone,LCMS,Pharmaceuticals & Veterinary,True,2,2,15.4,1.2,0.0009,0.001
+Lilial ,GCMS,"Sewage, Lifestyle & Personal Care",True,2,2,0.7,0.1,0.019,0.0294
+Di-n-octyl phthalate,GCMS,Flame Retardants & Plasticisers,True,2,2,0.7,0.1,0.421,0.6842
+Indole,GCMS,Other (Non-target match),False,2,2,0.7,0.1,1.93,2.706
+Decamethylcyclopentasiloxane (D5),GCMS,"Sewage, Lifestyle & Personal Care",True,2,2,0.7,0.1,0.45,0.49
+17-Methyltestosterone,LCMS,Pharmaceuticals & Veterinary,True,1,1,7.7,0.6,0.0035,0.0035
+"2,3-Dimethylphenol",GCMS,Other / Unclassified,True,1,1,0.4,0.0,0.043,0.043
+"2,3,6-TBA / 2,3,6-Trichlorobenzoic acid",LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.036,0.036
+"2,3,5,6-Tetrachloroaniline",GCMS,"Industrial, Solvents & Surfactants",True,1,1,0.4,0.0,0.004,0.004
+"1H-indole, 2-methyk-",GCMS,Other (Non-target match),False,1,1,0.4,0.0,3.8,3.8
+"1,4-Naphthoquinone",GCMS,Other / Unclassified,True,1,1,0.4,0.0,0.001,0.001
+"1-Tetradecanamine,N,N-dimethyl-",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.65,0.65
+"1-Cyclohexene-1-carboxaldehyde,2,6,6-trimethyl-",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.01,0.01
+"1-(2,2,3,5,6- pentamethylcyclohex-4-enyl)-9-(3,3,4-trimethylcyclohex-1",GCMS,Other (Non-target match),False,1,1,0.4,0.0,3.4,3.4
+Cinnamal,GCMS,"Sewage, Lifestyle & Personal Care",True,1,1,0.4,0.0,0.014,0.014
+Chlorpropham (Chloropropham),GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.035,0.035
+Chlorothalonil,GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.001,0.001
+Cedrol,GCMS,Other / Unclassified,True,1,1,0.4,0.0,0.054,0.054
+Cannabidivarin (CBDV),LCMS,Other / Unclassified,True,1,1,7.7,0.6,0.018,0.018
+"Carbamothioic acid,dimethyl-,S-methyl ester",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.02,0.02
+Cocaine,LCMS,Pharmaceuticals & Veterinary,True,1,1,7.7,0.6,0.0091,0.0091
+"Cyclohexanol, 2-(1,1-dimethylethyl)-",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.05,0.05
+Clozapine,LCMS,Pharmaceuticals & Veterinary,True,1,1,7.7,0.6,0.013,0.013
+Metolachlor,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.0083,0.0083
+Methyl Methacrylate,GCMS,Other / Unclassified,True,1,1,0.4,0.0,0.24,0.24
+"N,N-Dimethylacetamide",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.13,0.13
+N-nitrosodi-n-butylamine (NDnBA),GCMS,"Sewage, Lifestyle & Personal Care",True,1,1,0.4,0.0,0.033,0.033
+N-nitrosodiphenylamine (NDPHA),GCMS,"Sewage, Lifestyle & Personal Care",True,1,1,0.4,0.0,0.004,0.004
+"Naphthalene, 1,2,3,4-tetrahydro-",GCMS,PAHs,False,1,1,0.4,0.0,0.01,0.01
+Clobazam (Urbadan),LCMS,Pharmaceuticals & Veterinary,True,1,1,7.7,0.6,0.0011,0.0011
+Diethyl carbitol,GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.05,0.05
+"1,2,4-Triazine-3,5(2H,4H)-dione,6-(1,1-dimethylethyl)-",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.02,0.02
+"1,2,4-Trichlorobenzene",GCMS,"Industrial, Solvents & Surfactants",True,1,1,0.4,0.0,0.005,0.005
+Metconazole,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.0014,0.0014
+Metribuzin-diketo,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.012,0.012
+2-Naphthylamine,GCMS,"Industrial, Solvents & Surfactants",True,1,1,0.4,0.0,0.02,0.02
+"2-Butanedioic acid (E), bis(2-ethylhexyl) ester",GCMS,Flame Retardants & Plasticisers,False,1,1,0.4,0.0,0.19,0.19
+"2,6-Dimethylphenol",GCMS,Other / Unclassified,True,1,1,0.4,0.0,0.01,0.01
+Thiamphenicol,LCMS,Pharmaceuticals & Veterinary,True,1,1,7.7,0.6,0.0023,0.0023
+"Tetrasulfide, dimethyl",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.04,0.04
+2-Nitroaniline,GCMS,"Industrial, Solvents & Surfactants",True,1,1,0.4,0.0,0.007,0.007
+Tributylamine,GCMS,"Industrial, Solvents & Surfactants",True,1,1,0.4,0.0,0.134,0.134
+Triclosan-methyl,GCMS,Pharmaceuticals & Veterinary,True,1,1,0.4,0.0,0.002,0.002
+Triclosan,GCMS,Other / Unclassified,True,1,1,0.4,0.0,0.047,0.047
+"Tricyclo[5.2.1.0(2,6)dec-4-en-8-one",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.04,0.04
+Trifloxystrobin,GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,5.3,5.3
+UV-320,GCMS,Other / Unclassified,True,1,1,0.4,0.0,0.001,0.001
+Trinexapac-ethyl,GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.133,0.133
+Zearalanone (Zanone),LCMS,Pharmaceuticals & Veterinary,True,1,1,7.7,0.6,0.015,0.015
+beta-BHC (beta-HCH),GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.021,0.021
+"[1,4]Dioxino[2,3-b]-1,4-dioxin,hexahydro-",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.06,0.06
+Z-13-Octadecen-1-yl acetate,GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.33,0.33
+"2,5-Cyclohexadiene-1-one, 2,6-bis(1,1-dimethylethyl)-4-hydroxy-4-methy",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.04,0.04
+"2,6-Dichlorobenzonitrile",GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.002,0.002
+"o,p'-DDD",GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.004,0.004
+n-butylbenzene,GCMS,"Industrial, Solvents & Surfactants",True,1,1,0.4,0.0,0.008,0.008
+gamma-BHC (lindane),GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.003,0.003
+Metalaxyl,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.022,0.022
+Bisphenol F (BPF),GCMS,Other / Unclassified,True,1,1,0.4,0.0,0.066,0.066
+Mesotrione,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.081,0.081
+Mefenamic acid,LCMS,Pharmaceuticals & Veterinary,True,1,1,7.7,0.6,0.045,0.045
+Metamitron-desamino,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.018,0.018
+Dieldrin,GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.009,0.009
+Dicloran,GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.005,0.005
+Dicamba,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.27,0.27
+Dibutyl itaconate,GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.4,0.4
+"Dibenz[a,h]anthracene",GCMS,PAHs,True,1,1,0.4,0.0,0.434,0.434
+Cyromazine,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.0019,0.0019
+"D-Glucitol, 1,4:3,6,-dianhydro-2,5-di-O-methyl-",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.03,0.03
+Decahydronaphthalene (cis),GCMS,"Industrial, Solvents & Surfactants",True,1,1,0.4,0.0,0.021,0.021
+Lup-20(29)-en-3-one,GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.17,0.17
+Loratadine,LCMS,Pharmaceuticals & Veterinary,True,1,1,7.7,0.6,5.0,5.0
+Octanoic acid,GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.08,0.08
+Benzyl chloride,GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.73,0.73
+Pencycuron (Monceren),GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.038,0.038
+Oxfendazole,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.0029,0.0029
+Oxasulfuron,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.0067,0.0067
+Octamethylcyclotetrasiloxane (D4),GCMS,"Sewage, Lifestyle & Personal Care",True,1,1,0.4,0.0,0.07,0.07
+Leucomalachite green,LCMS,"Industrial, Solvents & Surfactants",True,1,1,7.7,0.6,0.01,0.01
+Dinoterb,GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.005,0.005
+Ketamine,GCMS,Pharmaceuticals & Veterinary,False,1,1,0.4,0.0,0.03,0.03
+Isopyrazam,GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.055,0.055
+Ketoconazole,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.0034,0.0034
+Diethylene glycol,GCMS,"Industrial, Solvents & Surfactants",True,1,1,0.4,0.0,0.026,0.026
+Dimethyl trisulfide,GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.02,0.02
+Dimetridazole,LCMS,Other / Unclassified,True,1,1,7.7,0.6,0.016,0.016
+Phenylbutazone,GCMS,Pharmaceuticals & Veterinary,True,1,1,0.4,0.0,0.048,0.048
+Phenethyl isocyanate,GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.16,0.16
+Pirimicarb,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.0052,0.0052
+Bendiocarb,GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.067,0.067
+"Benzene, 1,3-dimethoxy-",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.05,0.05
+Benzaldehyde,GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.37,0.37
+"Benzeneethanol,.alpha.,.alpha.-dimethyl-",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.06,0.06
+Imazamox,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.059,0.059
+Perfluoro Undecanoic Acid,LCMS,"Industrial, Solvents & Surfactants",True,1,1,7.7,0.6,,
+Bupirimate,GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.007,0.007
+Linuron,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.0013,0.0013
+Pyrimethanil,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.0011,0.0011
+Fenhexamid,GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.069,0.069
+Ranitidine,LCMS,Other / Unclassified,True,1,1,7.7,0.6,0.19,0.19
+Pymetrozine,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.0061,0.0061
+Propylene Carbonate,GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.04,0.04
+"Quinoline, 2,7-dimethyl-",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.01,0.01
+Acetochlor,GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.012,0.012
+9-Octadecen-1-ol,GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.69,0.69
+Avobenzone,GCMS,"Sewage, Lifestyle & Personal Care",True,1,1,0.4,0.0,0.792,0.792
+Aromandendrene,GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.02,0.02
+"7-Acetyl-6-ethyl-1,1,4,4,-tetramethyltetralin",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.07,0.07
+Benzoic acid,GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.08,0.08
+"Benzenesulfonamide, N-ethyl-4-methyl-",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.02,0.02
+Fosthiazate,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.0005,0.0005
+Flurtamone,GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.015,0.015
+Fluquinconazole,GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.048,0.048
+Fluoxastrobin,GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,9.8,9.8
+Fluazifop,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.0087,0.0087
+Fenhexamid,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.001,0.001
+Fenpropimorph (Ro 14-3169),GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.011,0.011
+Fipronil amide,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.0033,0.0033
+Sulfachloropyridazine,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.0006,0.0006
+Spiroxamine,GCMS,Pesticides & Herbicides,False,1,1,0.4,0.0,0.56,0.56
+Terbuthylazine (TERBA),LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.0013,0.0013
+Terbuthylazine (TERBA),GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.079,0.079
+Sulfamethizole,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.0036,0.0036
+Haloxyfop-methyl,LCMS,Pesticides & Herbicides,True,1,1,7.7,0.6,0.0001,0.0001
+Hexa(methoxymethyl)melamine,GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.03,0.03
+Hexathiepane,GCMS,Other (Non-target match),False,1,1,0.4,0.0,1.3,1.3
+"2-Pyrrolidinone,1-methyl-",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.09,0.09
+Tetrahydrocannabivarin (THCV),LCMS,Other / Unclassified,True,1,1,7.7,0.6,0.033,0.033
+Tetrahydrofuran,GCMS,"Industrial, Solvents & Surfactants",True,1,1,0.4,0.0,7.9,7.9
+"2-Propanone, 1-(3,5,5-trimethyl-2-cyclohexen-1-ylidene)-, (Z)-",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.02,0.02
+Tetradecanoic acid,GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.03,0.03
+Supraene,GCMS,Other (Non-target match),False,1,1,0.4,0.0,7.0,7.0
+3-Chloro-4-methylphenylisocyanate,GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.02,0.02
+"4,4'-DDD",GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.004,0.004
+"4-Piperidinone,2,2,6,6-tetramethyl-",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.02,0.02
+4-Methylanisole,GCMS,Other / Unclassified,True,1,1,0.4,0.0,0.004,0.004
+"4,4'-DDE",GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.002,0.002
+"4,4'-DDT",GCMS,Pesticides & Herbicides,True,1,1,0.4,0.0,0.007,0.007
+"1,3-Dicyclohexylurea",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.03,0.03
+"1,3-Dioxane, 4,4-dimethyl-",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.02,0.02
+4-tert-Octylphenol,GCMS,"Industrial, Solvents & Surfactants",True,1,1,0.4,0.0,0.087,0.087
+"tricyclo[5.2.1.0(2,6)] dec-4-en-8-one",GCMS,Other (Non-target match),False,1,1,0.4,0.0,0.02,0.02

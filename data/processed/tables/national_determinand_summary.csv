@@ -1,0 +1,33 @@
+det_code,label,unit,group,n_sites,n_samples,pct_censored,site_p10,site_p25,site_median,median_ci_low,median_ci_high,site_p75,site_p90,site_mean_of_means_low,site_mean_of_means_mid,site_mean_of_means_high
+0180,Orthophosphate (as P),mg/L,Core Physicochemical & Nutrients,1382,20684,5.04,0.005,0.015,0.047,0.0425,0.052,0.12,0.225,0.1215,0.1217,0.1219
+0348,Total Phosphorus (as P),mg/L,Core Physicochemical & Nutrients,1381,19084,3.32,0.0155,0.034,0.084,0.079,0.089,0.175,0.31,0.1815,0.1817,0.1819
+0111,Ammoniacal Nitrogen (as N),mg/L,Core Physicochemical & Nutrients,1382,20716,28.05,0.0053,0.014,0.0173,0.015,0.021,0.052,0.1034,0.0973,0.1012,0.105
+0119,Un-ionised Ammonia (as N),mg/L,Core Physicochemical & Nutrients,1381,20652,31.11,0.0,0.0001,0.0003,0.0003,0.0003,0.0007,0.0013,0.0012,0.0012,0.0013
+0117,Nitrate (as N),mg/L,Core Physicochemical & Nutrients,1382,20634,1.87,0.229,0.9885,3.18,2.9199,3.49,6.29,9.18,4.2709,4.2725,4.2742
+0118,Nitrite (as N),mg/L,Core Physicochemical & Nutrients,1382,20716,15.86,0.0005,0.0028,0.0125,0.0115,0.013,0.0255,0.051,0.0255,0.0257,0.0259
+0116,Total Oxidised Nitrogen (as N),mg/L,Core Physicochemical & Nutrients,1382,20683,2.65,0.23,0.9925,3.2,2.95,3.5,6.3375,9.245,4.2925,4.2952,4.2978
+9686,Total Nitrogen (as N),mg/L,Core Physicochemical & Nutrients,861,12097,0.03,1.95,3.3,5.5,5.2,5.8,8.45,11.0,6.5201,6.5202,6.5202
+9901,Dissolved Oxygen (% sat),%,Core Physicochemical & Nutrients,1382,20914,0.0,82.775,90.25,95.5,95.1,95.9,99.15,101.15,93.0122,93.0122,93.0122
+9924,Dissolved Oxygen (as O2),mg/L,Core Physicochemical & Nutrients,1382,20847,0.0,9.1455,9.92,10.6,10.6,10.7,11.2,11.65,10.407,10.407,10.407
+0076,Water Temperature,°C,Core Physicochemical & Nutrients,1382,20924,0.0,8.705,9.8625,10.75,10.65,10.85,11.7,12.6,10.7179,10.7179,10.7179
+0061,pH,pH,Core Physicochemical & Nutrients,1381,20958,0.01,7.36,7.64,7.88,7.86,7.9,8.055,8.185,7.7872,7.7873,7.7874
+0077,Conductivity (25°C),µS/cm,Core Physicochemical & Nutrients,1381,20908,0.0,112.5,235.0,549.5,522.0,574.0,747.0,916.0,548.9947,548.9947,548.9947
+0301,Dissolved Organic Carbon,mg/L,Core Physicochemical & Nutrients,1381,20533,0.02,1.7,2.85,4.4,4.3,4.7,6.5,9.9,5.9856,5.9856,5.9856
+0162,Alkalinity (as CaCO3),mg/L,Core Physicochemical & Nutrients,1335,19793,0.52,30.0,69.0,175.0,170.0,180.0,235.0,270.0,157.4546,157.4816,157.5087
+0172,Chloride,mg/L,Core Physicochemical & Nutrients,1329,19448,0.01,9.99,17.5,28.0,26.5,29.0,44.5,67.1,43.277,43.277,43.2771
+0182,"Silica, Reactive (as SiO2)",mg/L,Core Physicochemical & Nutrients,1381,20409,0.22,3.7,5.75,7.7,7.5,7.9,9.5,12.0,7.9924,7.9926,7.9928
+4821,Copper (BLM Bioavailable),µg/L,Metals (BLM & Dissolved),281,3877,0.0,0.05,0.08,0.13,0.11,0.14,0.18,0.255,0.1807,0.1807,0.1807
+4822,Zinc (BLM Bioavailable),µg/L,Metals (BLM & Dissolved),283,3944,0.0,0.59,0.8325,1.45,1.25,1.6,2.2,3.5,3.4673,3.4673,3.4673
+3878,Nickel (BLM Bioavailable),µg/L,Metals (BLM & Dissolved),283,3943,0.0,0.186,0.3275,0.535,0.49,0.575,0.7625,1.2,0.6753,0.6753,0.6753
+3377,Lead (BLM Bioavailable),µg/L,Metals (BLM & Dissolved),281,3878,0.0,0.01,0.02,0.03,0.03,0.03,0.05,0.08,0.1168,0.1168,0.1168
+4820,Manganese (BLM Bioavailable),µg/L,Metals (BLM & Dissolved),283,3944,0.0,3.4,5.0,11.0,9.8,13.0125,22.5,40.4,24.127,24.127,24.127
+6450,Copper (Dissolved),µg/L,Metals (BLM & Dissolved),284,3943,0.28,0.6015,0.9675,1.45,1.325,1.6,2.2,3.035,2.0214,2.0226,2.0239
+3408,Zinc (Dissolved),µg/L,Metals (BLM & Dissolved),286,4006,0.57,1.375,2.1125,3.425,3.075,3.925,5.5,10.0,11.0663,11.0681,11.07
+3410,Nickel (Dissolved),µg/L,Metals (BLM & Dissolved),286,4006,18.3,0.25,0.7012,1.3,1.175,1.5,2.2,3.325,1.7425,1.787,1.8314
+0052,Lead (Dissolved),µg/L,Metals (BLM & Dissolved),284,3942,45.21,0.05,0.05,0.1025,0.05,0.1175,0.2162,0.4935,0.6135,0.6372,0.6609
+0106,Cadmium (Dissolved),µg/L,Metals (BLM & Dissolved),284,3941,42.07,0.005,0.005,0.012,0.01,0.014,0.022,0.046,0.0609,0.063,0.0651
+6458,Manganese (Dissolved),µg/L,Metals (BLM & Dissolved),283,3959,35.77,5.0,5.0,17.5,14.0,19.0,36.75,84.2,42.7388,44.4309,46.123
+6460,Iron (Dissolved),µg/L,Metals (BLM & Dissolved),283,3958,31.08,15.0,15.0,64.0,47.0,75.0125,182.5,349.0,187.8138,192.3128,196.8119
+6037,Aluminium (Dissolved),µg/L,Metals (BLM & Dissolved),284,3942,37.14,5.0,5.0,13.0,11.25,16.0,34.0,70.05,62.971,65.2979,67.6247
+3007,Glyphosate,µg/L,Herbicides,272,2804,79.28,0.05,0.05,0.05,0.05,0.05,0.05,0.169,0.1059,0.1495,0.193
+7125,AMPA,µg/L,Herbicides,276,2825,66.58,0.05,0.05,0.05,0.05,0.05,0.1625,0.39,0.2276,0.269,0.3105

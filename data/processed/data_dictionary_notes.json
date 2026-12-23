@@ -1,0 +1,217 @@
+{
+  "source_dataset_url": "https://environment.data.gov.uk/dataset/21763290-f395-4ca1-bcf6-884c2e7548d4",
+  "licence": "Open Government Licence v3.0",
+  "attribution": "© Environment Agency copyright and/or database right 2025. All rights reserved.",
+  "sheets": {
+    "Readme": [
+      [
+        "IMPORTANT: PLEASE READ IN FULL BEFORE VIEWING OR MAKING USE OF THIS DATA"
+      ],
+      [
+        "River Surveillance Network analysis-ready dataset"
+      ],
+      [
+        "Data Source:Environment Agency archives (WIMS, Biosys, Ecosys)"
+      ],
+      [
+        "Date Extracted:02/12/2025"
+      ],
+      [
+        "Monitoring data date range:01/01/2021 to 31/12/2024"
+      ],
+      [
+        "Generic Description"
+      ],
+      [
+        "The River Surveillance Network (RSN) is one of a suite of monitoring networks that we, the Environment Agency (EA), have designed and implemented as part of the Natural Capital Ecosystem Assessment (NCEA) programme to monitor our freshwater environments. Our full set of networks spans multiple water environments including rivers, streams, lakes, groundwater, estuaries and coasts.  The RSN dataset combines key network and site information with sample and survey data collected since RSN monitoring began in January 2021. It includes standalone data, and a subset of RSN-specific data from Environment Agency archives.  Data is accompanied by the River Surveillance Network Sampling Framework Report. Please refer to this document for a full explanation of the network design, sampling parameters, and data management, cleaning and assurance. Dataset limitations and caveats are included below."
+      ],
+      [
+        "Data Dictionary Description:"
+      ],
+      [
+        "TOC:List of all feature classes (geospatial layers) and tables within the dataset FeatureClassFields:List of all feature class fields and their attributes TableFields:List of all table fields and their attributes Relationships:List of all relationships within the data ChangeLog:List of any schema updates or large-scale changes to the dataset  Domains are used for specific fields, to describe the values accepted in the dataset. Where domains apply, the value options are described under 'Value Domains' in the data dictionary. If a domain has not been applied to a field in the dataset, it is recorded as 'N/A' under 'Value Domains'."
+      ],
+      [
+        "Notes:"
+      ],
+      [
+        "This dataset reflects only a partial subset of the full set of samples planned in the surveys strategic sample design and is supplied as a partial dataset for experimental use. Additional years of data collection and publication will follow, at which point a fully representative sample will be available. Thus, this interim dataset is not entirely representative of the whole target population and may contain an element of bias, which may make it not suitable for all intended analytical purposes.  As an experimental dataset, the data may contain some errors despite the data undergoing quality assurance and interpretation of individual data results must be treated with caution.  Data is subject to future updates or amendments as new information becomes available or corrections are identified.  This dataset is not intended for compliance monitoring or enforcement purposes.  This dataset has been supplied for experimental purposes so users can familiarise themselves with NCEA data, its contents and structure and how it can be analysed, in advance of the later publication of the complete dataset. Please share any feedback on the data by emailing enquiries@environment-agency.gov.uk."
+      ],
+      [
+        "Limitations and caveats"
+      ],
+      [
+        "1. Representativeness  The RSN represents only the domain for which it was designed. It does not represent watercourses outside this domain such as canals.  The original GRTS design uses a random, equal probability site selection approach, ensuring that the RSN reflects the natural abundance and distribution of river types within its domain. As a result, rarer site types are less likely to be included, consistent with their lower prevalence in the environment. However, this representativeness applies at the national scale; it is not guaranteed at regional or local levels.  Field implementation and sampling constraints have led to some unavoidable spatial imbalances in the realised network as sites have been rejected and replaced. Consequently, design-based inference, for example, taking an unweighted mean of site results to derive a national average, is not currently appropriate. Instead, users should consider model-based analytical approaches, such as regression modelling or post-stratification weighting, to account for unequal spatial representation. Post-stratification weighting is likely to be the preferred approach, and such weights are expected to be released with future data iterations.  Users should exercise particular caution when making sub-national inferences. Before drawing conclusions at regional or local scales, users should evaluate the representativeness of the RSN sample within their area of interest and apply appropriate adjustments or modelling methods. Analyses based on fewer sites than the full five-year panel design will have lower statistical power and reduced precision compared with analyses using the complete dataset.  We continue to evaluate and quantify the representativeness of the implemented network and are developing suitable analytical approaches for inference.  Combining data from the RSN and Small Streams Network (SSN) does not produce a representative dataset of all rivers and streams in England. These networks were designed independently using separate domains. Design-based inference from the combined dataset is therefore not appropriate for national-scale assessments."
+      ],
+      [
+        "2. Water quality data  Sample analysis methods may change over time, which can affect results. Not all methods have the same sensitivity or limit of detection, so this should be considered during analysis. Changing to a method with a lower limit of detection may lead to more detections (as we detect lower concentrations), but this should not be interpreted as a true increase in the number of detections. If a concentration is below the laboratory detection limit, it will appear in the results with a “less than” symbol (<) followed by the detection limit value. For most parameters, this detection limit remains consistent throughout the dataset. However, for some parameters, such as polycyclic aromatic hydrocarbons (PAH), orthophosphate, and alkalinity, the detection limit may vary across the dataset."
+      ],
+      [
+        "3. LC-MS and GC-MS data  When using the LC-MS and GC-MS data, users should check the target database and READ_ME.xlsx in the zipped folder which accompanies Water quality monitoring data GC-MS and LC-MS semi-quantitative screen. Scans are compared only against compounds in this database, so if a compound of interest does not appear in the results, users should first confirm that it was included in the database at the time the samples were analysed. If a compound is in the database but no result is reported, this indicates a non-detect, meaning that the compound was not detected above the analytical detection limit. The database is updated over time as the test is developed. The READ_ME.xlsx outlines important limitations, detection-limit considerations, and other caveats relevant to interpreting these data.  The Water Quality Samples table in the geodatabase includes records of all samples collected for scan analysis for the full reporting period. There is a long lead time between sampling and release of scan results data onto the Defra Data Services Platform. Therefore, results data in the LC-MS GC-MS Samples table published in December 2025 only includes data up to 28 August 2024.  We are actively exploring options to improve the lead time for release of scan results data. Updates to the dataset will follow once process support and improvements have been implemented."
+      ],
+      [
+        "4. Ecology  Data for invertebrates is collected at mixed taxonomic levels. Phytobenthos and macrophytes are recorded at species level. Only taxa listed on the prescribed scoring lists for macrophytes are included. This covers all scoring taxa in the LEAFPACS2 ecological assessment tool, along with a small number of additional terrestrial taxa. The macrophyte audit process has a similarity requirement of 95%. The invertebrate AQC (Analytical quality control) programme has a known and measured bias rate of 1.68 taxa, and our error rates are required to be within +/- 2 taxa for every sample."
+      ],
+      [
+        "5. River Habitats Survey data  The standard RHS methodology requires 10 spot checks and a sweep up survey over a 500 m reach, but some flexibility is acceptable to a minimum of 7 spot-checks. Surveys with fewer than 7 recorded spot-checks are not published."
+      ],
+      [
+        "6. Data quality  Data held in our data archives undergoes some basic quality checks, but there remains a risk of erroneous values. Care should be taken to consider the range of realistic values that might be expected for any variable when interpreting and analysing the data.  A ‘Flagged for review field?’ is included in the Macrophyte, Macroinvertebrate and Phytobenthos sample and sample taxa tables. These records have been identified as requiring further validation, which is ongoing. Data flagged as ‘Yes’ should be used with caution."
+      ],
+      [
+        "7. Disaggregation  The GRTS design means that data from the RSN can, in principle, be disaggregated to smaller reporting units while retaining statistical validity. However, caution is required when working with subsets of sites. The RSN design was optimised for national representativeness, and individual sites or local subsets may not adequately capture the full range of conditions or features within a given area. Subpopulation analyses are most reliable when based on sufficiently large samples to preserve representativeness.  The RSN panel design ensures that each panel is spatially balanced and therefore nationally representative. Individual panels can be analysed either in isolation or in combination with other panels.  However, analyses based on fewer sites than the full five-year panel design will have lower statistical power and reduced precision compared with analyses using the complete dataset. Users should therefore interpret results derived from subsets of the data with caution and assess whether the available sample size provides sufficient power for detecting the effects or trends of interest.  National estimates can, in principle, be compared across years within a survey cycle, but such comparisons should be made carefully, considering the statistical power of a smaller sample size."
+      ],
+      [
+        "8. Using the data in LEAFPACS2, RICT and DARLEQ3 Classification Tools  LEAFPACS2 (for macrophytes), RICT (for macroinvertebrates) and DARLEQ3 (for diatoms) are UK ecological assessment tools that compare observed aquatic communities with those expected under natural conditions to produce Ecological Quality Ratios (EQRs). Together, they provide a standardised framework for classifying and monitoring the ecological status of rivers under the Water Framework Directive (WFD).  RSN sites were selected to provide an unbiased and spatially balanced sample of river locations across England. They were not selected to represent specific river reaches or waterbodies, nor to meet all input and site selection requirements for the assessment tools. Some RSN site environments are not represented within the predictive models underpinning the tools. Not all RSN sites will produce data within the model parameters underpinning these tools. Consequently, not all RSN data can be processed directly through these tools.  Many sites do meet the necessary criteria and could be used with these tools once identified, although such sites are not yet flagged within the dataset."
+      ],
+      [
+        "9. Publication in accordance with Open Government Licence  Excluded from this dataset (and future versions of it) are: • Samples identified as not for open release (for example pollution samples) • Sample locations identified as not for open release (no RSN sites in this release have been identified as such) • Location-sensitive protected species data • Culvert details identified within River Habitat Surveys • Samples relating to potable water supply sites"
+      ]
+    ],
+    "TOC": [
+      [
+        "Name",
+        "Dataset Type",
+        "Summary",
+        "Description",
+        "Links to supporting documentation on the Data Services Platform"
+      ],
+      [
+        "RSN Sites",
+        "FeatureClass",
+        "The RSN Sites feature class contains site details for the current site version for all sites in the River Surveillance Network (RSN). Previous site versions are stored in the RSN Sites Archive feature class.",
+        "The RSN Sites feature class stores the current details of all the sites in the River Surveillance Network (RSN), including the panel they are assigned to, and the identifiers where sample data are stored in the WIMS (water quality), Biosys (ecology) and Ecosys (river habitat survey) databases. There is one record in this feature class for each site in the original GRTS sample (RSN = 2600 sites). For RSN, the final network consists of 1600 sites. Sites are given a site status of Active (sites assessed and accepted onto the network) or Retired (sites retired after being accepted onto the network). The ‘Site version start’ field specifies the date from which this record is valid. If a site has been retired, the ‘Date removed’ field specifies the date the site was retired from the network. Past site versions are recorded in the RSN Sites Archive feature class. The point is located at the GRTS location (from the original network design); the actual sampling locations are stored in the RSN Water Quality Sample Points and RSN Ecology Sample Points feature classes."
+      ],
+      [
+        "RSN Sites Archive",
+        "FeatureClass",
+        "The RSN Sites Archive feature class contains site details for any previous versions of a River Surveillance Network (RSN) site. Current site versions are stored in the RSN Sites feature class.",
+        "This feature class mirrors the RSN Sites feature class, but it stores past versions of the RSN site details, which might include changes to the site status, or changes to the WIMS, Biosys or Ecosys identifiers associated with the site. The 'Site version start' and ‘Site version end’ fields specify the period over which each record is applicable. The point is located at the GRTS location (from the original network design); the actual sampling locations are stored in the RSN Water Quality Sample Points and RSN Ecology Sample Points feature classes."
+      ],
+      [
+        "RSN Ecology Sample Points",
+        "FeatureClass",
+        "The RSN Ecology Sample Points feature class contains the Biosys sample point locations for sites in the River Surveillance Network (RSN). The Biosys database stores ecology sample data.",
+        "This feature class stores the sampling location recorded in Biosys where ecology samples are taken, for sites in the River Surveillance Network (RSN). This includes both current and previous sampling locations."
+      ],
+      [
+        "RSN Water Quality Sample Points",
+        "FeatureClass",
+        "The RSN Water Quality Sample Points feature class contains the WIMS sample point locations for sites in the River Surveillance Network (RSN). The WIMS database stores water quality sample data.",
+        "This feature class stores the sampling location recorded in WIMS where water quality samples are taken, for sites in the River Surveillance Network (RSN). This includes both current and previous sampling locations."
+      ],
+      [
+        "RSN River Habitat Survey Reaches",
+        "FeatureClass",
+        "The RSN River Habitat Survey Reaches feature class contains the river habitat survey reaches from the Ecosys database corresponding to RSN sites accepted onto the network.",
+        "The RSN River Habitat Survey Reaches feature class contains the river habitat survey reaches from the Ecosys database corresponding to RSN sites accepted onto the network. This includes both current and any previous survey reaches associated with the site. Three co-ordinates are recorded for each survey reach – the upstream point, the midpoint, and the downstream point. In this feature layer, the three survey points have been connected by straight lines to give an indication of the survey reach – in reality the survey follows the line of the river. This feature class is updated on an ad-hoc basis. If any of the NGRs associated with the survey reach are missing or appear to be incorrect, the attribute review_ngr_flag (NGR(s) flagged for review?) will be set to 'Yes'. These data are in the process of being corrected in Ecosys. If any of the NGRs have been adjusted as an interim measure and are different to those recorded in Ecosys, the attribute reach_adjusted_flag (Reach adjusted?) will be set to 'Yes'. Co-ordinates are provided in both British National Grid (OSGB36) eastings and northings, and WGS84 latitudes and longitudes, for the upstream, midpoint, and downstream points of the survey reach."
+      ],
+      [
+        "RSN Panel Design",
+        "Table",
+        "The RSN Panel Design table contains information on which River Surveillance Network (RSN) panels are collected in any given year.",
+        "This table contains the panel design of the River Surveillance Network (RSN) and which year each panel is due to be sampled. This table covers the design up to and including the tenth year of data collection (2030 for RSN). The panel design includes a combination of sites which are monitored every year (Panel_00), and rotating panels which are either monitored in two consecutive years (Panel_01 to Panel_05), or one year in five (Panel_06 to Panel_10)."
+      ],
+      [
+        "RSN River Habitat Surveys",
+        "Table",
+        "The RSN River Habitat Surveys table contains the key metric outputs from the river habitat surveys of River Surveillance Network (RSN) sites, including some calculated measures of survey completeness.",
+        "The River Habitat Survey is a long running and extensive geomorphological survey that is also completed as part of the RSN programme. River Habitat Surveys are scheduled to be carried out at RSN sites once every five years. Surveys in this table have a driver of “Rivers Surveillance Network - Routine monitoring at surveillance network sites”; have been carried out since 01/01/2021; have survey_status (Survey status) ‘Accepted’; and have a completeness_score (Completeness score) >= 70%."
+      ],
+      [
+        "RSN Diatom Samples",
+        "Table",
+        "The RSN Diatom Samples table contains details of diatom samples collected under the River Surveillance Network (RSN) programme.",
+        "Diatom samples are collected as part of the River Surveillance Network (RSN) programme. Sites in the RSN are sampled according to a panel design such that any given site is sampled either i) annually, ii) in two consecutive years with a three-year gap, or iii) once in five years. In a year that a site is scheduled for sampling, two diatom samples should be collected, one in spring and one in autumn. This dataset contains diatom samples from RSN sites and is taken from the Biosys database. This table contains details of all diatom samples taken at RSN sites since 01/01/2021 where the sample reason is “National: RSN - Rivers Surveillance Network”. If review_flag (Flagged for review?) = Yes, the sample requires further validation, which is ongoing. Data flagged as ‘Yes’ should be used with caution.",
+        "Freshwater river diatom surveys (Biosys)"
+      ],
+      [
+        "RSN Macroinvertebrate Samples",
+        "Table",
+        "The RSN Macroinvertebrate Samples table contains details of benthic macroinvertebrate samples collected under the River Surveillance Network (RSN) programme.",
+        "Benthic macroinvertebrate samples are collected as part of the River Surveillance Network (RSN) programme. Sites in the RSN are sampled according to a panel design such that any given site is sampled either i) annually, ii) in two consecutive years with a three-year gap, or iii) once in five years. In a year that a site is scheduled for sampling, two macroinvertebrate samples should be collected, one in spring and one in autumn. A further environment-only sample in the summer will be collected once only at each site. The macroinvertebrate samples and the environment-only samples can be identified by the sample_type (Sample type) field. This dataset contains macroinvertebrate samples from RSN sites and is taken from the Biosys database. This table contains details of all macroinvertebrate samples taken at RSN sites since 01/01/2021 where the sample reason is “National: RSN - Rivers Surveillance Network”. If review_flag (Flagged for review?) = Yes, the sample requires further validation, which is ongoing. Data flagged as ‘Yes’ should be used with caution.",
+        "Freshwater river macroinvertebrate surveys (Biosys)"
+      ],
+      [
+        "RSN Macrophyte Samples",
+        "Table",
+        "The RSN Macrophyte Samples table contains details of macrophyte surveys collected under the River Surveillance Network (RSN) programme.",
+        "Macrophyte surveys are carried out as part of the River Surveillance Network (RSN) programme. Sites in the RSN are sampled according to a panel design such that any given site is sampled either i) annually, ii) in two consecutive years with a three-year gap, or iii) once in five years. In a year that a site is scheduled for sampling, one macrophyte survey should be conducted, in the summer.* This dataset contains macrophyte surveys from RSN sites and is taken from the Biosys database. This table contains details of all macrophyte surveys carried out at RSN sites since 01/01/2021 where the sample reason is “National: RSN - Rivers Surveillance Network”. If review_flag (Flagged for review?) = Yes, the survey requires further validation, which is ongoing. Data flagged as ‘Yes’ should be used with caution. *In future, sites in Panel_00 will be monitored for macrophytes once in the five-year rotation, not every year.",
+        "Freshwater river macrophyte surveys (Biosys)"
+      ],
+      [
+        "RSN Water Quality Samples",
+        "Table",
+        "The RSN Water Quality Samples table contains details of water quality samples collected as part of the River Surveillance Network (RSN) and archived to the WIMS water quality database.",
+        "This table contains details of all water quality samples taken at RSN sites since 1 January 2021, where the purpose_desc (Purpose description) is ‘MONITORING (NATIONAL AGENCY POLICY)’ or ‘PLANNED INVESTIGATION (NATIONAL AGENCY POLICY)’. Note that there is no specific purpose for RSN monitoring. The purposes 'MONITORING (NATIONAL AGENCY POLICY)' and 'PLANNED INVESTIGATION (NATIONAL AGENCY POLICY)' will encompass all samples collected as part of the RSN programme, and may include some samples collected for routine monitoring. In each year a site is scheduled for monitoring (according to the panel design), one water sample should be collected per month. Note that it can take up to three months (sometimes longer) from the sample being collected for the analysis to be available in WIMS (and therefore in this dataset). A breakdown of compounds found in LC-MS (liquid chromatrography-mass spectrometry) and GC-MS (gas chromatrography-mass spectrometry) scans can be found in the RSN LCMS GCMS Samples table, linked to samples in this table by sample_id (Sample ID). The text_result (Text result) field in RSN Water Quality Samples for LC-MS and GC-MS scans can have one of four values: • No target compounds detected. In this case there will be no related records in the RSN LCMS GCMS Samples table. • No target compounds detected but other compounds detected. In this case there should be related records in the RSN LCMS GCMS Samples table but they are currently missing due to a problem with the scan data processing tool. • Target compounds detected. In this case related records in the RSN LCMS GCMS Samples table are expected. • Target compounds and other compounds detected. In this case related records in the RSN LCMS GCMS Samples table are expected. Records in the RSN LCMS GCMS Samples table are derived from a data extract dated 28 August 2024. GC-MS (gas chromatography-mass spectrometry) scan analysis has been carried out on samples from a proportion of RSN sites since 2021. LC-MS (liquid chromatography-mass spectrometry) scan analysis has been carried out on samples from a proportion of RSN sites in 2021, 2022 and 2025."
+      ],
+      [
+        "RSN LCMS GCMS Samples",
+        "Table",
+        "The RSN LCMS GCMS Samples table contains the LC-MS (liquid chromatography-mass spectrometry) and GC-MS (gas chromatography-mass spectrometry) scan results for samples collected under the River Surveillance Network (RSN) programme.",
+        "The library of compounds that the Environment Agency uses for target screen sampling can be found in the RSN LCMS GCMS Target Database table. A record in that table can be linked to a scan result in this table using the method_number_name attribute. A breakdown of compounds found in LC-MS and GC-MS scans can be found in the RSN LCMS GCMS Samples table, and these records are linked to samples in the RSN Water Quality Samples table by sample_id (Sample ID). The text_result (Text result) field in RSN Water Quality Samples for LC-MS and GC-MS scans can have one of four values: • No target compounds detected. In this case there will be no related records in the RSN LCMS GCMS Samples table. • No target compounds detected but other compounds detected. In this case there should be related records in the RSN LCMS GCMS Samples table but they are currently missing due to a problem with the scan data processing tool. • Target compounds detected. In this case related records in the RSN LCMS GCMS Samples table are expected. • Target compounds and other compounds detected. In this case related records in the RSN LCMS GCMS Samples table are expected.  Records in the RSN LCMS GCMS Samples table are derived from a data extract dated 28 August 2024. GC-MS (gas chromatography-mass spectrometry) scan analysis has been carried out on samples from a proportion of RSN sites since 2021. LC-MS (liquid chromatography-mass spectrometry) scan analysis has been carried out on samples from a proportion of RSN sites in 2021, 2022 and 2025.  Full limitations and caveats for use of the LC-MS / GC-MS data are given in the READ_ME.xlsx in the zipped folder download from the Defra Data Services Platform (search \"Water quality monitoring data GC-MS and LC-MS semi-quantitative screen\") . You must read these limitations and caveats before using the LC-MS / GC-MS data.",
+        "Water quality monitoring data GC-MS and LC-MS semi-quantitative screen"
+      ],
+      [
+        "RSN Diatom Sample Taxa",
+        "Table",
+        "The RSN Diatom Sample Taxa table contains details of diatom sample taxa for samples collected under the River Surveillance Network (RSN) programme.",
+        "Diatom samples are collected as part of the River Surveillance Network (RSN) programme. Sites in the RSN are sampled according to a panel design such that any given site is sampled either i) annually, ii) in two consecutive years with a three-year gap, or iii) once in five years. In a year that a site is scheduled for sampling, two diatom samples should be collected, one in spring and one in autumn. This table contains details of sample taxa from the diatom samples and is taken from the Biosys database."
+      ],
+      [
+        "RSN Macroinvertebrate Sample Taxa",
+        "Table",
+        "The RSN Macrophyte Sample Taxa table contains details of macrophyte sample taxa for samples collected under the River Surveillance Network (RSN) programme.",
+        "Benthic macroinvertebrate samples are collected as part of the River Surveillance Network (RSN) programme. Sites in the RSN are sampled according to a panel design such that any given site is sampled either i) annually, ii) in two consecutive years with a three-year gap, or iii) once in five years. In a year that a site is scheduled for sampling, two macroinvertebrate samples should be collected, one in spring and one in autumn. This table contains details of sample taxa from the macroinvertebrate samples and is taken from the Biosys database."
+      ],
+      [
+        "RSN Macrophyte Sample Taxa",
+        "Table",
+        "The RSN Macrophyte Sample Taxa table contains details of macrophyte sample taxa for samples collected under the River Surveillance Network (RSN) programme.",
+        "Macrophyte surveys are carried out as part of the River Surveillance Network (RSN) programme. Sites in the RSN are sampled according to a panel design such that any given site is sampled either i) annually, ii) in two consecutive years with a three-year gap, or iii) once in five years. In a year that a site is scheduled for sampling, one macrophyte survey should be conducted, in the summer. This table contains details of sample taxa from the macrophyte surveys and is taken from the Biosys database."
+      ],
+      [
+        "RSN Site Catchments",
+        "Table",
+        "The RSN Site Catchments table contains details of the various catchment designations the River Surveillance Network (RSN) site is located in.",
+        "The RSN Site Catchments table contains details of the various catchment designations the River Surveillance Network (RSN) site is located in. These designations include Environment Agency public facing area, Environment Agency water management area, river basin district, management catchment, operational catchment and water body. River basin districts, management catchments, operational catchments and water bodies are nested in a hierarchy with river basin districts as the largest unit, and water bodies the smallest."
+      ],
+      [
+        "RSN LCMS GCMS Target Database",
+        "Table",
+        "The RSN LCMS GCMS Target Database table contains the library of compounds that the Environment Agency uses for LC-MS (liquid chromatography-mass spectrometry) and GC-MS (gas chromatography-mass spectrometry) target screening sampling (known as EA NLS target database).",
+        "The RSN LCMS GCMS Target Database table contains the library of compounds that the Environment Agency uses for target screening sampling (known as EA NLS target database). LC-MS and GC-MS scan results can be found in the RSN LCMS GCMS Samples table. A result in that table can be linked to this target database using the method_number_name attribute. The limit of detection (LoD) is dependent on compound, sample matrix and sample volume extracted. • LC-MS LoD - lowest concentration evaluated 0.001ug/l. Minimum reporting value (MRV) 0.0001ug/l • GC-MS LoD - lowest concentration evaluated 0.01ug/l. Minimum reporting value (MRV) 0.001ug/l PCB = Polychlorinated biphenyl Anastrozole & Norethisterone = LoD information added 25/03/2022. Iprodione LoD updated 15/03/2024. Q-na = quantitation is not yet available; presence or absence only. L-na = quantitation available but LoD not evaluated.  Full limitations and caveats for use of the LC-MS / GC-MS data are given in the READ_ME.xlsx in the zipped folder download from the Defra Data Services Platform (search \"Water quality monitoring data GC-MS and LC-MS semi-quantitative screen\") . You must read these limitations and caveats before using the LC-MS / GC-MS data.",
+        "Water quality monitoring data GC-MS and LC-MS semi-quantitative screen"
+      ]
+    ],
+    "ChangeLog": [
+      [
+        "Date",
+        "Description"
+      ],
+      [
+        "02/12/2025",
+        "Original publication"
+      ]
+    ]
+  },
+  "extracted_csvs": [
+    "NCEA_River_Surveillance_Network_ARD_Open/RSN Diatom Sample Taxa.csv",
+    "NCEA_River_Surveillance_Network_ARD_Open/RSN Diatom Samples.csv",
+    "NCEA_River_Surveillance_Network_ARD_Open/RSN Ecology Sample Points.csv",
+    "NCEA_River_Surveillance_Network_ARD_Open/RSN LCMS GCMS Samples.csv",
+    "NCEA_River_Surveillance_Network_ARD_Open/RSN LCMS GCMS Target Database.csv",
+    "NCEA_River_Surveillance_Network_ARD_Open/RSN Macroinvertebrate Sample Taxa.csv",
+    "NCEA_River_Surveillance_Network_ARD_Open/RSN Macroinvertebrate Samples.csv",
+    "NCEA_River_Surveillance_Network_ARD_Open/RSN Macrophyte Sample Taxa.csv",
+    "NCEA_River_Surveillance_Network_ARD_Open/RSN Macrophyte Samples.csv",
+    "NCEA_River_Surveillance_Network_ARD_Open/RSN Panel Design.csv",
+    "NCEA_River_Surveillance_Network_ARD_Open/RSN River Habitat Survey Reaches.csv",
+    "NCEA_River_Surveillance_Network_ARD_Open/RSN River Habitat Surveys.csv",
+    "NCEA_River_Surveillance_Network_ARD_Open/RSN Site Catchments.csv",
+    "NCEA_River_Surveillance_Network_ARD_Open/RSN Sites Archive.csv",
+    "NCEA_River_Surveillance_Network_ARD_Open/RSN Sites.csv",
+    "NCEA_River_Surveillance_Network_ARD_Open/RSN Water Quality Sample Points.csv",
+    "NCEA_River_Surveillance_Network_ARD_Open/RSN Water Quality Samples.csv"
+  ]
+}

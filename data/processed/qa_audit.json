@@ -1,0 +1,172 @@
+{
+  "sites": {
+    "n_sites": 1600,
+    "n_catchments": 1600,
+    "panel_counts": {
+      "Panel_00": 100,
+      "Panel_01": 100,
+      "Panel_02": 100,
+      "Panel_03": 100,
+      "Panel_04": 100,
+      "Panel_05": 100,
+      "Panel_06": 200,
+      "Panel_07": 200,
+      "Panel_08": 200,
+      "Panel_09": 200,
+      "Panel_10": 200
+    },
+    "status_counts": {
+      "Active": 1573,
+      "Retired": 27
+    },
+    "rbd_counts": {
+      "Humber": 319,
+      "South West": 303,
+      "Anglian": 183,
+      "Severn": 179,
+      "Thames": 175,
+      "North West": 168,
+      "Northumbria": 116,
+      "South East": 91,
+      "Solway Tweed": 63,
+      "Dee": 3
+    },
+    "wq_sample_points_rows": 1601,
+    "wq_sample_points_dup_network_ids": [
+      "RSN1803"
+    ],
+    "wq_sample_points_note": "RSN Water Quality Sample Points has 1601 rows for 1600 unique sites: RSN1803 has both a Superseded and Current row.",
+    "eco_sample_points_rows": 1601,
+    "eco_sample_points_dup_network_ids": [
+      "RSN0790",
+      "RSN1803"
+    ],
+    "panel_design_rows": 40
+  },
+  "screening_denominators": {
+    "gcms_4994_samples": 3918,
+    "gcms_4994_sites": 281,
+    "gcms_4994_text_breakdown": {
+      "Target compounds detected.": 2371,
+      "Target compounds and other compounds detected.": 1398,
+      "No target compounds detected.": 93,
+      "No target compounds detected but other compounds detected.": 56
+    },
+    "lcms_7299_samples": 163,
+    "lcms_7299_sites": 13,
+    "lcms_7299_text_breakdown": {
+      "Target compounds detected.": 163
+    }
+  },
+  "water_quality": {
+    "raw_rows": 738918,
+    "numeric_rows": 738918,
+    "text_rows": 0,
+    "clean_numeric_rows": 738878,
+    "unique_samples": 21689,
+    "unique_sites_wq": 1384,
+    "unique_determinands": 186,
+    "date_range": [
+      "2021-01-19 07:58:00",
+      "2024-12-31 14:14:00"
+    ],
+    "purpose_counts": {
+      "MN": 737765,
+      "PN": 1153
+    },
+    "meas_sign_counts": {
+      "": 446479,
+      "<": 292225,
+      ">": 214
+    },
+    "pct_censored_all_numeric": 39.55,
+    "outliers_flagged_and_excluded": 40,
+    "outlier_breakdown": {
+      "0061_pH": 1,
+      "9901_Dissolved Oxygen (% sat)": 2,
+      "negative_non_temp_concentrations": 37
+    },
+    "rows_by_year": {
+      "2021": 172089,
+      "2022": 184726,
+      "2023": 177877,
+      "2024": 204186
+    },
+    "samples_by_year": {
+      "2021": 5210,
+      "2022": 5570,
+      "2023": 5214,
+      "2024": 5695
+    },
+    "determinands_with_lod_shift_flag": 11
+  },
+  "ecology_and_habitat": {
+    "macroinvertebrates": {
+      "raw_rows": 4829,
+      "env_only_rows": 1421,
+      "review_flag_yes_excluded": 31,
+      "valid_bio_rows": 3383,
+      "valid_bio_sites": 1306,
+      "env_sites_with_silt": 1354
+    },
+    "macrophytes": {
+      "raw_rows": 1763,
+      "review_flag_yes_excluded": 42,
+      "valid_rows": 1647,
+      "valid_sites": 1210
+    },
+    "diatoms": {
+      "raw_rows": 2855,
+      "review_flag_yes_excluded": 5,
+      "valid_rows": 2850,
+      "valid_sites": 1122
+    },
+    "river_habitat_survey": {
+      "raw_rows": 1057,
+      "unique_sites": 1057,
+      "completeness_counts": {
+        "Complete (10 complete spot checks)": 540,
+        "Mostly complete (7-9 complete spot checks)": 517
+      },
+      "status_counts": {
+        "ACCEPTED": 1057
+      },
+      "balsam_sites": 352,
+      "hogweed_sites": 26,
+      "knotweed_sites": 47
+    }
+  },
+  "lcms_gcms": {
+    "total_detection_rows": 44288,
+    "target_db_rows": 1934,
+    "target_db_match_rate_pct": 91.7,
+    "less_than_flag_counts": {
+      "No": 44287,
+      "Yes": 1
+    },
+    "by_method": {
+      "GCMS": {
+        "rows": 37632,
+        "sites_with_detections": 277,
+        "samples_with_detections": 2913,
+        "unique_compounds": 427
+      },
+      "LCMS": {
+        "rows": 6656,
+        "sites_with_detections": 13,
+        "samples_with_detections": 162,
+        "unique_compounds": 263
+      }
+    },
+    "category_row_counts": {
+      "Pesticides & Herbicides": 9464,
+      "PAHs": 8351,
+      "Industrial, Solvents & Surfactants": 6998,
+      "Pharmaceuticals & Veterinary": 6170,
+      "Sewage, Lifestyle & Personal Care": 4644,
+      "Flame Retardants & Plasticisers": 4498,
+      "Other / Unclassified": 3896,
+      "Other (Non-target match)": 267
+    }
+  }
+}
